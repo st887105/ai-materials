@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v1.1",
+  "version": "v1.2",
   "updated": "2026-12-17",
   "categories": [
     {
@@ -41,6 +41,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v1.2",
+      "date": "2026-12-17",
+      "note": "各校網站專區新增「史貝爾的學習天地」（虎尾國中 史貝爾老師）",
+      "added": [
+        "m016"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v1.1",
       "date": "2026-12-17",
@@ -245,6 +256,16 @@
       "type": "他校網站",
       "url": "https://sites.google.com/csps.tyc.edu.tw/shis-local/%E8%B3%87%E8%A8%8A%E7%B5%84%E7%94%A8%E7%9A%84%E8%B3%87%E7%94%A2%E7%AE%A1%E7%90%86%E7%B3%BB%E7%B5%B1",
       "desc": "他校分享的資訊組資產管理系統；同站另有學生健康資訊系統、公文小助手、校園網管儀表板的下載與手冊。",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "m016",
+      "cat": "sites",
+      "title": "史貝爾的學習天地",
+      "source": "雲林縣虎尾國中 史貝爾老師",
+      "type": "他校網站",
+      "url": "https://jh-learn.web.app/",
+      "desc": "車站主題的自學平台：日韓越泰等外語、台語客語與原住民族語、英檢多益、APCS 程式，各條路線有單字、文法、會話與測驗，可用 Google 登入記錄進度。",
       "added": "2026-12-17"
     }
   ]
