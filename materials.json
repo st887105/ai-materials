@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v1.2",
+  "version": "v1.3",
   "updated": "2026-12-17",
   "categories": [
     {
@@ -41,6 +41,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v1.3",
+      "date": "2026-12-17",
+      "note": "AI 工具合集新增阿剛老師自製的「投上來 AirPlay」課堂投影工具",
+      "added": [
+        "m017"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v1.2",
       "date": "2026-12-17",
@@ -266,6 +277,16 @@
       "type": "他校網站",
       "url": "https://jh-learn.web.app/",
       "desc": "車站主題的自學平台：日韓越泰等外語、台語客語與原住民族語、英檢多益、APCS 程式，各條路線有單字、文法、會話與測驗，可用 Google 登入記錄進度。",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "m017",
+      "cat": "hub",
+      "title": "投上來 AirPlay：4 台 iPad 同時投影到講台電腦",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "免費軟體",
+      "url": "https://kentxchang.blogspot.com/2026/12/airplay4-ipad.html",
+      "desc": "講台電腦當 AirPlay 接收端，最多 4 台 iPhone／iPad 免裝 App 同時投影，自動分割畫面，可畫筆批註、錄成 MP4；Windows 與 Mac 版免費下載，CC BY-NC-SA。",
       "added": "2026-12-17"
     }
   ]
