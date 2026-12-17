@@ -44,9 +44,10 @@
     {
       "version": "v1.3",
       "date": "2026-12-17",
-      "note": "AI 工具合集新增阿剛老師自製的「投上來 AirPlay」課堂投影工具",
+      "note": "AI 工具合集新增阿剛老師的「投上來 AirPlay」；各校網站專區新增瓦特老師的「投吧!畫面~」隔空投影",
       "added": [
-        "m017"
+        "m017",
+        "m018"
       ],
       "changed": [],
       "hidden": [],
@@ -287,6 +288,16 @@
       "type": "免費軟體",
       "url": "https://kentxchang.blogspot.com/2026/12/airplay4-ipad.html",
       "desc": "講台電腦當 AirPlay 接收端，最多 4 台 iPhone／iPad 免裝 App 同時投影，自動分割畫面，可畫筆批註、錄成 MP4；Windows 與 Mac 版免費下載，CC BY-NC-SA。",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "m018",
+      "cat": "sites",
+      "title": "投吧!畫面~ 隔空投影",
+      "source": "瓦特老師（桃園市大勇國小）",
+      "type": "他校網站",
+      "url": "https://cast.water64.tw/guide",
+      "desc": "iPad 掃 QR Code 就把畫面投到電腦，兩邊免裝程式、不必同一網路。接收的電腦要登入：大勇國小帳號或管理員加入名單才能長時間用，其他人只能遊客試用 1 分鐘。",
       "added": "2026-12-17"
     }
   ]
