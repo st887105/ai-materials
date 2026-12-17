@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v1.0",
+  "version": "v1.1",
   "updated": "2026-12-17",
   "categories": [
     {
@@ -41,6 +41,20 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v1.1",
+      "date": "2026-12-17",
+      "note": "Kahoot 試題匯入產生器換成作者奕鈞老師的新網址（舊址 littleyi22.github.io/Kahoot 已改為搬家通知）；暫時隱藏 2 項待補網址的教材（ㄚ亮笑長的備課助手、阿剛老師的AI自製軟體地圖）",
+      "added": [],
+      "changed": [
+        "m012"
+      ],
+      "hidden": [
+        "m005",
+        "m008"
+      ],
+      "removed": []
+    },
     {
       "version": "v1.0",
       "date": "2026-12-17",
@@ -114,7 +128,9 @@
       "type": "網站",
       "url": "",
       "desc": "21 則提示詞的備課一條龍：教材整理、教案、教材、評量到簡報，國小國中皆適用（原頁內嵌 V3.1，網址待補）。",
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "hidden": true,
+      "hiddenReason": "網址待補，補上後移除 hidden 再上架"
     },
     {
       "id": "m006",
@@ -144,7 +160,9 @@
       "type": "網站",
       "url": "",
       "desc": "170 個自製工具，依 AI、GAS、HTML 教學遊戲、測驗、特教等分類（原頁內嵌，網址待補）。",
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "hidden": true,
+      "hiddenReason": "網址待補，補上後移除 hidden 再上架"
     },
     {
       "id": "m009",
@@ -184,11 +202,16 @@
       "id": "m012",
       "cat": "exam",
       "title": "Kahoot 試題匯入產生器",
-      "source": "littleyi22",
+      "source": "奕鈞老師",
       "type": "線上工具",
-      "url": "https://littleyi22.github.io/Kahoot/",
-      "desc": "把題目轉成 Kahoot 可匯入的格式。",
-      "added": "2026-12-17"
+      "url": "https://ijun-ai.com/exam/kahoot/app/",
+      "desc": "把題庫文字或試卷照片（TXT、PDF、圖片）轉成 Kahoot 可匯入的 Excel，支援智慧斷題。",
+      "added": "2026-12-17",
+      "extra": {
+        "label": "使用說明頁",
+        "url": "https://ijun-ai.com/exam/kahoot/"
+      },
+      "updated": "2026-12-17"
     },
     {
       "id": "m013",

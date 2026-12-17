@@ -14,6 +14,8 @@
   *{box-sizing:border-box}
   body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
   a{color:inherit}
+  .openfull{display:block;text-align:center;padding:10px 12px;background:var(--accent);color:var(--accent-ink);font-weight:700;text-decoration:none}
+  .openfull[hidden]{display:none}
   header{background:#2b2b2b;color:#fff;padding:28px 16px 22px;text-align:center;border-bottom:6px solid var(--accent)}
   header h1{margin:0;font-size:clamp(1.5rem,4.5vw,2.2rem);letter-spacing:.05em}
   header p{margin:6px 0 0;color:#d9d9d9;font-size:.9rem}
@@ -78,9 +80,10 @@
 </head>
 <body>
 <header>
-  <h1>車城國小｜AI教材專區<span class="badge" id="ver">v1.0</span></h1>
+  <h1>車城國小｜AI教材專區<span class="badge" id="ver">v1.1</span></h1>
   <p>給老師的 AI 備課、命題與特教工具 · 更新 <span id="upd">—</span></p>
 </header>
+<a id="openFull" class="openfull" href="https://st887105.github.io/ai-materials/" target="_blank" rel="noopener" hidden>📱 在新分頁開啟完整網站 ↗</a>
 
 <main>
   <div class="tools">
@@ -131,6 +134,12 @@
     $("#list").innerHTML = '<div class="empty">教材資料載入失敗，請重新整理頁面。</div>';
     return;
   }
+
+  // hidden: true 的教材暫不上架（例如網址待補），資料保留在 materials.json
+  data.items = data.items.filter(i => !i.hidden);
+
+  // 被嵌入協作平台時，顯示「在新分頁開啟完整網站」
+  if (window.self !== window.top) $("#openFull").hidden = false;
 
   $("#ver").textContent = data.version;
   $("#upd").textContent = data.updated;
