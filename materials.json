@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v1.7",
+  "version": "v1.8",
   "updated": "2026-12-18",
   "categories": [
     {
@@ -47,6 +47,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v1.8",
+      "date": "2026-12-18",
+      "note": "找到ㄚ亮笑長的備課助手 For Gemini Notebook 網址並上架",
+      "added": [
+        "m005"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v1.7",
       "date": "2026-12-18",
@@ -221,11 +232,13 @@
       "title": "ㄚ亮笑長的備課助手 For Gemini Notebook",
       "source": "ㄚ亮笑長練功坊",
       "type": "網站",
-      "url": "",
-      "desc": "21 則提示詞的備課一條龍：教材整理、教案、教材、評量到簡報，國小國中皆適用（原頁內嵌 V3.1，網址待補）。",
-      "added": "2026-12-17",
-      "hidden": true,
-      "hiddenReason": "網址待補，補上後移除 hidden 再上架"
+      "url": "https://gnb.52hal.cc/",
+      "desc": "用 Gemini Notebook 完成一次完整備課：先備齊課本、習作、課綱等資料，再照 21 則提示詞依序做出教材整理、教案、教材、評量與簡報，可切換國小或國中示例（V3.1，2026-11-01 版）。",
+      "added": "2026-12-18",
+      "extra": {
+        "label": "ㄚ亮笑長練功坊部落格",
+        "url": "https://aliang6724.blogspot.com/"
+      }
     },
     {
       "id": "m006",
