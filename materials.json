@@ -1,7 +1,7 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v1.3",
-  "updated": "2026-12-17",
+  "version": "v1.4",
+  "updated": "2026-12-18",
   "categories": [
     {
       "id": "own",
@@ -41,6 +41,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v1.4",
+      "date": "2026-12-18",
+      "note": "AI 命題與評量新增阿凱老師的「PIRLS 閱讀理解生成站 PRO」",
+      "added": [
+        "m019"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v1.3",
       "date": "2026-12-17",
@@ -299,6 +310,16 @@
       "url": "https://cast.water64.tw/guide",
       "desc": "iPad 掃 QR Code 就把畫面投到電腦，兩邊免裝程式、不必同一網路。接收的電腦要登入：大勇國小帳號或管理員加入名單才能長時間用，其他人只能遊客試用 1 分鐘。",
       "added": "2026-12-17"
+    },
+    {
+      "id": "m019",
+      "cat": "exam",
+      "title": "PIRLS 閱讀理解生成站 PRO",
+      "source": "阿凱老師教育工具",
+      "type": "線上工具",
+      "url": "https://cagoooo.github.io/Akai/tool/87/",
+      "desc": "上傳課本照片或貼上文章，Gemini 依 PIRLS 四層次（提取、推論、詮釋整合、評估批判）出閱讀理解題並附解析，也有 Chrome 擴充套件可從網頁直接出題。",
+      "added": "2026-12-18"
     }
   ]
 }
