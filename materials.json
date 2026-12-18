@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v1.9",
+  "version": "v2.0",
   "updated": "2026-12-18",
   "categories": [
     {
@@ -28,6 +28,12 @@
       "desc": "阿剛老師用 AI 自製的免費工具精選，依教學情境挑選"
     },
     {
+      "id": "sunghsi",
+      "name": "松禧老師教學日誌",
+      "icon": "📘",
+      "desc": "Google 認證培訓師松禧老師的部落格精選，依用途挑選；點進原文會看到他網站的廣告"
+    },
+    {
       "id": "exam",
       "name": "AI 命題與評量",
       "icon": "📝",
@@ -47,6 +53,37 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v2.0",
+      "date": "2026-12-18",
+      "note": "新增「松禧老師教學日誌」分類：部落格總覽與 18 篇精選文章，計時器移入此分類",
+      "added": [
+        "m043",
+        "m044",
+        "m045",
+        "m046",
+        "m047",
+        "m048",
+        "m049",
+        "m050",
+        "m051",
+        "m052",
+        "m053",
+        "m054",
+        "m055",
+        "m056",
+        "m057",
+        "m058",
+        "m059",
+        "m060",
+        "m061"
+      ],
+      "changed": [
+        "m042"
+      ],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v1.9",
       "date": "2026-12-18",
@@ -630,13 +667,219 @@
     },
     {
       "id": "m042",
-      "cat": "sites",
+      "cat": "sunghsi",
       "title": "語文競賽計時系統（線上計時器）",
       "source": "松禧老師（松禧老師教學日誌）",
       "type": "網頁工具",
       "url": "https://sunghsi-teach.blogspot.com/2026/12/blog-post.html",
-      "desc": "語文競賽專用計時器：預設 3 分鐘、2:30 短鈴提醒、時間到長鳴，可一鍵換下一位選手，可改 3／4／5 分鐘賽制與鈴聲，手機掃碼就能遠端搖控。工具嵌在部落格文章裡，文章頁面有 Google 廣告會插進計時器畫面，按「網頁全版」也擋不掉。",
+      "desc": "課堂活動｜語文競賽專用計時器：預設 3 分鐘、2:30 短鈴提醒、時間到長鳴，可一鍵換下一位選手，可改 3／4／5 分鐘賽制與鈴聲，手機掃碼就能遠端搖控。工具嵌在部落格文章裡，文章頁面有 Google 廣告會插進計時器畫面，按「網頁全版」也擋不掉。",
       "added": "2026-12-18"
+    },
+    {
+      "id": "m043",
+      "cat": "sunghsi",
+      "title": "松禧老師教學日誌（部落格首頁）",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "部落格總覽",
+      "url": "https://sunghsi-teach.blogspot.com/",
+      "desc": "松禧老師的教學部落格，主題有 Google 應用、Apps Script 自動化、Chromebook 管理、網管筆記。原站廣告多，建議先在本專區挑好文章再點進去。",
+      "added": "2026-12-18",
+      "extra": {
+        "label": "研習主題一覽",
+        "url": "https://sunghsi-teach.blogspot.com/p/blog-page_19.html"
+      }
+    },
+    {
+      "id": "m044",
+      "cat": "sunghsi",
+      "title": "研習主題一覽",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "研習清單",
+      "url": "https://sunghsi-teach.blogspot.com/p/blog-page_19.html",
+      "desc": "教師研習｜松禧老師開過的研習主題，含 Gemini、NotebookLM、Chromebook、Workspace、Canva、Magic School 等，每個主題連到講義。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m045",
+      "cat": "sunghsi",
+      "title": "Gemini 把校園行事曆加到 Google 日曆",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "教學文章",
+      "url": "https://sunghsi-teach.blogspot.com/2026/01/gemini-google.html",
+      "desc": "Gemini 應用｜把學校行事曆交給 Gemini 整理，再匯入 Google 日曆，省去一筆一筆手動輸入。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m046",
+      "cat": "sunghsi",
+      "title": "Gemini 拍貼機",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "教學文章",
+      "url": "https://sunghsi-teach.blogspot.com/2026/06/gemini.html",
+      "desc": "Gemini 應用｜用 Gemini 做出學校專屬的拍貼機網頁，適合校慶或活動攤位。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m047",
+      "cat": "sunghsi",
+      "title": "Gemini Canvas 自製互動網頁",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "教學文章",
+      "url": "https://sunghsi-teach.blogspot.com/2025/09/gemini-canvas.html",
+      "desc": "Gemini 應用｜示範用 Gemini Canvas 把想法做成互動網頁，同系列還有公告、世界時鐘、每日一句等小工具。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m048",
+      "cat": "sunghsi",
+      "title": "NotebookLM 進階功能",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "教學文章",
+      "url": "https://sunghsi-teach.blogspot.com/2025/10/notebooklm.html",
+      "desc": "Gemini 應用｜介紹 NotebookLM 較進階的用法，適合已經用過基本功能的老師。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m049",
+      "cat": "sunghsi",
+      "title": "線上獎狀、標籤套印小幫手",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "Apps Script",
+      "url": "https://sunghsi-teach.blogspot.com/2026/12/apps-script.html",
+      "desc": "行政自動化｜用 Apps Script 從試算表批次套印獎狀和標籤，不用再一張張改名字。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m050",
+      "cat": "sunghsi",
+      "title": "運動會獎狀列印與貼紙",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "Apps Script",
+      "url": "https://sunghsi-teach.blogspot.com/2025/12/google-apps-script.html",
+      "desc": "行政自動化｜運動會成績登記後直接產生獎狀與貼紙，適合體育組或活動承辦人。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m051",
+      "cat": "sunghsi",
+      "title": "表單寄送 PDF 報名表",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "Apps Script",
+      "url": "https://sunghsi-teach.blogspot.com/2025/09/google-sheets-apps-script-pdf.html",
+      "desc": "行政自動化｜Google 表單送出後自動產生 PDF 並寄給填表人，另有優化版文章。",
+      "added": "2026-12-18",
+      "extra": {
+        "label": "優化版",
+        "url": "https://sunghsi-teach.blogspot.com/2025/12/apps-script-pdf.html"
+      }
+    },
+    {
+      "id": "m052",
+      "cat": "sunghsi",
+      "title": "定時開關 Google 表單",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "Apps Script",
+      "url": "https://sunghsi-teach.blogspot.com/2025/03/google-apps-scriptgoogle.html",
+      "desc": "行政自動化｜設定時間讓表單自動開放或關閉收件，報名截止不用守在電腦前。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m053",
+      "cat": "sunghsi",
+      "title": "一鍵合併試算表工作表",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "Apps Script",
+      "url": "https://sunghsi-teach.blogspot.com/2025/11/google.html",
+      "desc": "行政自動化｜把多個工作表的資料合併成一張，適合彙整各班回收的資料。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m054",
+      "cat": "sunghsi",
+      "title": "GAS 自製排課系統",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "Apps Script",
+      "url": "https://sunghsi-teach.blogspot.com/2026/08/google-apps-script.html",
+      "desc": "行政自動化｜用 Apps Script 和試算表做排課系統，適合教務處排課參考。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m055",
+      "cat": "sunghsi",
+      "title": "GAS 線上投票系統",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "Apps Script",
+      "url": "https://sunghsi-teach.blogspot.com/2026/01/google-apps-script.html",
+      "desc": "班級經營｜自製線上投票系統，可用在班級幹部或活動票選。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m056",
+      "cat": "sunghsi",
+      "title": "建立自己的級務工作台",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "教學文章",
+      "url": "https://sunghsi-teach.blogspot.com/2026/11/google.html",
+      "desc": "班級經營｜用 Google 工具組合出導師自己的級務工作台，集中班級常用資料與連結；續篇在第二集。",
+      "added": "2026-12-18",
+      "extra": {
+        "label": "級務工作台 Ⅱ",
+        "url": "https://sunghsi-teach.blogspot.com/2026/11/google_02128617315.html"
+      }
+    },
+    {
+      "id": "m057",
+      "cat": "sunghsi",
+      "title": "GAS 班級線上佈告欄",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "Apps Script",
+      "url": "https://sunghsi-teach.blogspot.com/2026/08/google-apps-script_01053423252.html",
+      "desc": "班級經營｜做一個放在協作平台上的班級佈告欄，老師發布、學生查看。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m058",
+      "cat": "sunghsi",
+      "title": "不同學校網域帳號互相加入 Classroom",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "教學文章",
+      "url": "https://sunghsi-teach.blogspot.com/2026/10/google-workspace-classroom.html",
+      "desc": "Classroom｜跨校合作時，讓不同學校網域的帳號能加入同一個 Classroom 的設定方式。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m059",
+      "cat": "sunghsi",
+      "title": "GAS 批次更新 Chromebook 自訂欄位",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "Apps Script",
+      "url": "https://sunghsi-teach.blogspot.com/2026/08/google-apps-scriptdiy-chromebook.html",
+      "desc": "Chromebook 管理｜給學校網管，用 Apps Script 批次寫入 Chromebook 的自訂欄位，方便管理財產與借用。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m060",
+      "cat": "sunghsi",
+      "title": "Chromebook 無法上網時查 IP 和 MAC",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "教學文章",
+      "url": "https://sunghsi-teach.blogspot.com/2026/06/chromebook-ip-wifi-mac.html",
+      "desc": "Chromebook 管理｜學生機連不上網時，查出 IP 與 MAC 位址的步驟，方便網管排除問題。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m061",
+      "cat": "sunghsi",
+      "title": "Google 認證知多少",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "教學文章",
+      "url": "https://sunghsi-teach.blogspot.com/2026/06/google.html",
+      "desc": "教師研習｜整理 Google 教育認證的種類和準備方向，想考認證的老師可先看這篇。",
+      "added": "2026-12-18",
+      "extra": {
+        "label": "GCE 練功房",
+        "url": "https://sunghsi-teach.blogspot.com/p/gce.html"
+      }
     }
   ]
 }
