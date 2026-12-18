@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>車城國小｜AI教材專區</title>
-<meta name="claude:search" content="給國小老師的 AI 教材目錄，依分類收錄 Gemini 與 Gem 應用、AI 工具合集、AI 命題與評量、特教 AI 工具。可搜尋、依分類篩選、點卡片看說明並開啟連結，頂端列出最新新增的教材。">
+<meta name="claude:search" content="給國小老師的 AI 教材目錄，依分類收錄 Gemini 與 Gem 應用、AI 工具合集、阿剛老師自製工具精選、AI 命題與評量、特教 AI 工具。可搜尋、依分類篩選、點卡片看說明並開啟連結，頂端列出最新新增的教材。">
 <meta name="description" content="車城國小 AI 教材專區：AI 備課、命題與特教工具整理。">
 <style>
   :root{
@@ -80,7 +80,7 @@
 </head>
 <body>
 <header>
-  <h1>車城國小｜AI教材專區<span class="badge" id="ver">v1.6</span></h1>
+  <h1>車城國小｜AI教材專區<span class="badge" id="ver">v1.7</span></h1>
   <p>給老師的 AI 備課、命題與特教工具 · 更新 <span id="upd">—</span></p>
 </header>
 <a id="openFull" class="openfull" href="https://st887105.github.io/ai-materials/" target="_blank" rel="noopener" hidden>📱 在新分頁開啟完整網站 ↗</a>
@@ -153,7 +153,16 @@
   const fresh = data.items.filter(i => i.added === latest);
   if (fresh.length){
     $("#newDate").textContent = latest + "，" + fresh.length + " 項";
-    $("#newList").innerHTML = fresh.map(i => `<li><a href="#" data-id="${esc(i.id)}">${esc(i.title)}</a></li>`).join("");
+    // 同一分類一次新增超過 3 項時，合併成一行，點了直接切到該分類
+    const byCat = {};
+    fresh.forEach(i => (byCat[i.cat] = byCat[i.cat] || []).push(i));
+    const lines = [];
+    data.categories.forEach(c => {
+      const g = byCat[c.id]; if (!g) return;
+      if (g.length > 3) lines.push(`<li><a href="#" data-goto="${esc(c.id)}">${esc(c.icon)} ${esc(c.name)}：新增 ${g.length} 項，點此查看</a></li>`);
+      else g.forEach(i => lines.push(`<li><a href="#" data-id="${esc(i.id)}">${esc(i.title)}</a></li>`));
+    });
+    $("#newList").innerHTML = lines.join("");
     $("#newBox").hidden = false;
   }
 
@@ -208,6 +217,14 @@
   function closeModal(){ $("#modal").classList.remove("show"); }
 
   document.addEventListener("click", async e => {
+    const g = e.target.closest("#newList a[data-goto]");
+    if (g){
+      e.preventDefault();
+      const chip = document.querySelector(`.chip[data-cat="${g.dataset.goto}"]`);
+      if (chip) chip.click();
+      $("#list").scrollIntoView({behavior:"smooth", block:"start"});
+      return;
+    }
     const c = e.target.closest(".card, #newList a");
     if (c){ e.preventDefault(); openModal(c.dataset.id); return; }
     if (e.target.matches("[data-close]") || e.target.id === "modal") closeModal();

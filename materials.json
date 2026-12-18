@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v1.6",
+  "version": "v1.7",
   "updated": "2026-12-18",
   "categories": [
     {
@@ -22,6 +22,12 @@
       "desc": "其他老師整理的 AI 工具總表"
     },
     {
+      "id": "kent",
+      "name": "阿剛老師自製工具",
+      "icon": "🛠️",
+      "desc": "阿剛老師用 AI 自製的免費工具精選，依教學情境挑選"
+    },
+    {
       "id": "exam",
       "name": "AI 命題與評量",
       "icon": "📝",
@@ -41,6 +47,39 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v1.7",
+      "date": "2026-12-18",
+      "note": "新增「阿剛老師自製工具」分類，依教學情境精選 21 項；阿剛老師軟體地圖移入此分類；導覽頁 kent/ 併入主網站後移除",
+      "added": [
+        "m021",
+        "m022",
+        "m023",
+        "m024",
+        "m025",
+        "m026",
+        "m027",
+        "m028",
+        "m029",
+        "m030",
+        "m031",
+        "m032",
+        "m033",
+        "m034",
+        "m035",
+        "m036",
+        "m037",
+        "m038",
+        "m039",
+        "m040",
+        "m041"
+      ],
+      "changed": [
+        "m008"
+      ],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v1.6",
       "date": "2026-12-18",
@@ -210,17 +249,227 @@
     },
     {
       "id": "m008",
-      "cat": "hub",
+      "cat": "kent",
       "title": "阿剛老師的AI自製軟體地圖",
       "source": "阿剛老師（雲林縣成功國小）",
-      "type": "導覽頁",
-      "url": "https://st887105.github.io/ai-materials/kent/",
-      "desc": "阿剛老師用 AI 自製的 170 個免費工具，分 27 類。本專區做了導覽頁，依課堂互動、出題評量、備課、班級經營、影音、電腦教室挑出常用工具。",
+      "type": "工具總地圖",
+      "url": "https://filedn.com/laMtL9jmKf7JrDEQG0A6OPy/html/list/%E6%96%B0%E7%89%88%E4%BB%8B%E9%9D%A2%E8%A8%AD%E8%A8%881150813/index_view.html",
+      "desc": "阿剛老師 170 個自製工具的總地圖，分 27 類，可搜尋與篩選。下方卡片是本專區依教學情境挑出的常用工具。",
       "added": "2026-12-18",
       "extra": {
-        "label": "阿剛老師原始軟體地圖",
-        "url": "https://filedn.com/laMtL9jmKf7JrDEQG0A6OPy/html/list/%E6%96%B0%E7%89%88%E4%BB%8B%E9%9D%A2%E8%A8%AD%E8%A8%881150813/index_view.html"
+        "label": "阿剛老師的部落格",
+        "url": "https://kentxchang.blogspot.com/"
       }
+    },
+    {
+      "id": "m021",
+      "cat": "kent",
+      "title": "互動回應牆",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "Firebase 需自建",
+      "url": "https://kentxchang.blogspot.com/2026/06/plurk.html",
+      "desc": "課堂互動｜學生用文字、圖片或塗鴉回應，老師挑出來在大屏討論，可匯出紀錄。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m022",
+      "cat": "kent",
+      "title": "剛好簡報",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "Firebase 需自建",
+      "url": "https://kentxchang.blogspot.com/2025/12/pdf.html",
+      "desc": "課堂互動｜把 PDF 講義變成學生能即時塗鴉、打字或選擇作答的互動簡報。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m023",
+      "cat": "kent",
+      "title": "教室大屏工具 V2",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "GAS 需自行部署",
+      "url": "https://kentxchang.blogspot.com/2025/11/20-all-in-one.html",
+      "desc": "課堂互動｜計分板、計時器、噪音偵測、抽籤集中在一個畫面，可同步到雲端。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m024",
+      "cat": "kent",
+      "title": "桌面彈幕工具 V3",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "Windows 程式",
+      "url": "https://kentxchang.blogspot.com/2026/01/blog-post_28.html",
+      "desc": "課堂互動｜學生掃 QR Code，留言直接飄過老師的螢幕，也能收檔案。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m025",
+      "cat": "kent",
+      "title": "剛好測",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "Firebase 需自建",
+      "url": "https://kentxchang.blogspot.com/2025/12/ai.html",
+      "desc": "出題評量｜貼課文、PDF 或圖片讓 AI 出選擇題，支援 PIRLS 題型與答題分析。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m026",
+      "cat": "kent",
+      "title": "PIRLS 閱讀測驗產生器",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "網頁工具",
+      "url": "https://kentxchang.blogspot.com/2026/05/aihtmlpirls.html",
+      "desc": "出題評量｜依 PIRLS 四個層次產生閱讀測驗網頁，成績存回 Google 試算表。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m027",
+      "cat": "kent",
+      "title": "YouTube 互動式測驗生成器",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "網頁工具",
+      "url": "https://kentxchang.blogspot.com/2025/07/ai-youtube.html",
+      "desc": "出題評量｜在影片指定時間跳出選擇題，AI 出題需自備 Gemini API Key。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m028",
+      "cat": "kent",
+      "title": "Google 測驗表單生成工具",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "網頁工具",
+      "url": "https://kentxchang.blogspot.com/2025/07/google.html",
+      "desc": "出題評量｜上傳文本或 PDF，產生知識題或閱讀理解的 Google 表單測驗。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m029",
+      "cat": "kent",
+      "title": "簡報設計王 v3",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "網頁工具",
+      "url": "https://kentxchang.blogspot.com/2026/04/v3-ai.html",
+      "desc": "備課簡報｜依講義或圖片規劃簡報內容與版面，有繪本、漫畫模式。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m030",
+      "cat": "kent",
+      "title": "時事融入教學備課神器",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "網頁工具",
+      "url": "https://kentxchang.blogspot.com/2026/04/blog-post_13.html",
+      "desc": "備課簡報｜找最新時事接上課本內容，產出教案、補充文本或學習單。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m031",
+      "cat": "kent",
+      "title": "社會科 3-2-1 學習單生成器",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "網頁工具",
+      "url": "https://kentxchang.blogspot.com/2026/04/3-2-1-ai.html",
+      "desc": "備課簡報｜依課文產生 3-2-1 策略紙本學習單，可切換注音。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m032",
+      "cat": "kent",
+      "title": "AI 文件生成器",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "網頁工具",
+      "url": "https://kentxchang.blogspot.com/2026/06/ai-ai-word.html",
+      "desc": "備課簡報｜教案、會議紀錄、學習單等範本，產生後可匯出 Word。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m033",
+      "cat": "kent",
+      "title": "班級親師互動網",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "GAS 需自行部署",
+      "url": "https://kentxchang.blogspot.com/2026/07/line.html",
+      "desc": "班級經營｜留言板、回條照片打包下載、聯絡簿已讀統計，減少 LINE 溝通壓力。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m034",
+      "cat": "kent",
+      "title": "教師課堂管理整合工具 V4",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "GAS 需自行部署",
+      "url": "https://kentxchang.blogspot.com/2026/01/v4.html",
+      "desc": "班級經營｜點名、加扣分、抽籤、座位表、作業追蹤，可切換多個班級。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m035",
+      "cat": "kent",
+      "title": "免登入雲端硬碟上傳工具",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "GAS 需自行部署",
+      "url": "https://kentxchang.blogspot.com/2025/03/blog-post.html",
+      "desc": "行政｜學生和家長不用登入就能把檔案交到老師的雲端硬碟。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m036",
+      "cat": "kent",
+      "title": "計畫成果照片檔案生成器",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "GAS 需自行部署",
+      "url": "https://kentxchang.blogspot.com/2026/01/blog-post_5.html",
+      "desc": "行政｜整理計畫成果照片並產生檔案，可用 QR Code 分享。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m037",
+      "cat": "kent",
+      "title": "有聲繪本影片創作工具箱",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "網頁工具",
+      "url": "https://kentxchang.blogspot.com/2026/04/blog-post_18.html",
+      "desc": "影音字幕｜把 AI 做好的圖文和語音合成有聲書影片或翻頁書。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m038",
+      "cat": "kent",
+      "title": "Faster-Whisper 語音轉文字",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "Windows 程式",
+      "url": "https://kentxchang.blogspot.com/2026/04/whisper.html",
+      "desc": "影音字幕｜在自己電腦把影片或錄音轉成 SRT 字幕，不用上傳。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m039",
+      "cat": "kent",
+      "title": "影片壓縮工具",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "Windows 程式",
+      "url": "https://kentxchang.blogspot.com/2026/04/blog-post.html",
+      "desc": "影音字幕｜依目標檔案大小壓縮影片，解決上傳容量限制。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m040",
+      "cat": "kent",
+      "title": "區網廣播與作業管理工具 V5.1",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "Windows 程式",
+      "url": "https://kentxchang.blogspot.com/2026/02/v51.html",
+      "desc": "電腦教室｜同步老師桌面、一鍵派送網址、收學生作業，免安裝。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m041",
+      "cat": "kent",
+      "title": "虛擬滑鼠伺服器",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "Windows 程式",
+      "url": "https://kentxchang.blogspot.com/2026/06/virtual-mouse-server.html",
+      "desc": "電腦教室｜用手機或平板當電腦觸控板，走到教室後面也能操作。",
+      "added": "2026-12-18"
     },
     {
       "id": "m009",
