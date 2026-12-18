@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v2.0",
+  "version": "v2.1",
   "updated": "2026-12-18",
   "categories": [
     {
@@ -34,6 +34,12 @@
       "desc": "Google 認證培訓師松禧老師的部落格精選，依用途挑選；點進原文會看到他網站的廣告"
     },
     {
+      "id": "agui",
+      "name": "阿貴校長的 AI 工具",
+      "icon": "🎓",
+      "desc": "新北市永福國小蔡明貴校長自製的 GPT 與網頁工具；GPT 要登入 ChatGPT 才能用"
+    },
+    {
       "id": "exam",
       "name": "AI 命題與評量",
       "icon": "📝",
@@ -53,6 +59,26 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v2.1",
+      "date": "2026-12-18",
+      "note": "新增「阿貴校長的 AI 工具」分類：教學網站、Muse.ai 手冊、5 個 GPT 與 3 個網頁工具",
+      "added": [
+        "m062",
+        "m063",
+        "m064",
+        "m065",
+        "m066",
+        "m067",
+        "m068",
+        "m069",
+        "m070",
+        "m071"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v2.0",
       "date": "2026-12-18",
@@ -880,6 +906,134 @@
         "label": "GCE 練功房",
         "url": "https://sunghsi-teach.blogspot.com/p/gce.html"
       }
+    },
+    {
+      "id": "m062",
+      "cat": "agui",
+      "title": "阿貴校長的教學網站",
+      "source": "阿貴校長（新北市永福國小 蔡明貴校長）",
+      "type": "網站總覽",
+      "url": "https://teach.ezschool.tw/",
+      "desc": "蔡明貴校長的師培課程教學網站，有學習資源、AI 學習應用清單、作業上傳和隨機抽籤等頁面。",
+      "added": "2026-12-18",
+      "extra": {
+        "label": "校長個人簡介",
+        "url": "https://emaker.tw"
+      }
+    },
+    {
+      "id": "m063",
+      "cat": "agui",
+      "title": "阿貴校長的 Muse.ai 使用手冊",
+      "source": "阿貴校長（新北市永福國小 蔡明貴校長）",
+      "type": "使用手冊",
+      "url": "https://museai.tw/",
+      "desc": "Muse.ai 影片生成｜依身分分版的免費手冊，有國小老師、校長、行政、家長、學生等版本，國小老師版最新。",
+      "added": "2026-12-18",
+      "extra": {
+        "label": "國小老師版",
+        "url": "https://museai.tw/go.php?id=elementary"
+      }
+    },
+    {
+      "id": "m064",
+      "cat": "agui",
+      "title": "教育現場常用程式撰寫小助手",
+      "source": "阿貴校長（新北市永福國小 蔡明貴校長）",
+      "type": "ChatGPT GPT",
+      "url": "https://chatgpt.com/g/g-675704ad98208191ac3feb96f49f6f49-a-gui-xiao-chang-de-jiao-yu-xian-chang-chang-yong-cheng-shi-zhuan-xie-xiao-zhu-shou",
+      "desc": "教材網頁｜用文字描述需求，GPT 產生可直接用的互動網頁程式碼，適合自製教材小網頁。",
+      "added": "2026-12-18",
+      "extra": {
+        "label": "翻轉教育介紹文",
+        "url": "https://flipedu.parenting.com.tw/article/010309"
+      }
+    },
+    {
+      "id": "m065",
+      "cat": "agui",
+      "title": "網站設計 GPT 助理",
+      "source": "阿貴校長（新北市永福國小 蔡明貴校長）",
+      "type": "ChatGPT GPT",
+      "url": "https://cc.emaker.tw/mkweb",
+      "desc": "教師網站｜輸入一句自我介紹，產生手機電腦都能看的個人網站程式碼，再自行換內容。",
+      "added": "2026-12-18",
+      "extra": {
+        "label": "翻轉教育介紹文",
+        "url": "https://flipedu.parenting.com.tw/article/010313"
+      }
+    },
+    {
+      "id": "m066",
+      "cat": "agui",
+      "title": "教育現場文件快速分析助理",
+      "source": "阿貴校長（新北市永福國小 蔡明貴校長）",
+      "type": "ChatGPT GPT",
+      "url": "https://chatgpt.com/g/g-688ead37485c819186829c63e1230e64-a-gui-xiao-chang-de-jiao-yu-xian-chang-wen-jian-kuai-su-fen-xi-zhu-li",
+      "desc": "行政文件｜把學校的公文、計畫等文件交給它快速分析、整理重點。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m067",
+      "cat": "agui",
+      "title": "日曆連結小助手",
+      "source": "阿貴校長（新北市永福國小 蔡明貴校長）",
+      "type": "ChatGPT GPT",
+      "url": "https://chatgpt.com/g/g-Ll3D7dDYo-a-gui-xiao-chang-de-ri-li-lian-jie-xiao-zhu-shou",
+      "desc": "行事曆｜把活動文字變成可一鍵加入的 Google 日曆連結，適合發給同仁或家長。",
+      "added": "2026-12-18",
+      "extra": {
+        "label": "翻轉教育介紹文",
+        "url": "https://flipedu.parenting.com.tw/article/009692"
+      }
+    },
+    {
+      "id": "m068",
+      "cat": "agui",
+      "title": "中小學校長數位學習領導指引助理",
+      "source": "阿貴校長（新北市永福國小 蔡明貴校長）",
+      "type": "ChatGPT GPT",
+      "url": "https://chatgpt.com/g/g-spvFeZawY-jiao-yu-bu-zhong-xiao-xue-xiao-chang-shu-wei-xue-xi-ling-dao-zhi-yin-zhu-li",
+      "desc": "學校領導｜依教育部校長數位學習領導指引，幫學校規劃數位學習策略。",
+      "added": "2026-12-18",
+      "extra": {
+        "label": "翻轉教育介紹文",
+        "url": "https://flipedu.parenting.com.tw/article/009682"
+      }
+    },
+    {
+      "id": "m069",
+      "cat": "agui",
+      "title": "級務處理與回應家長小助手",
+      "source": "阿貴校長（新北市永福國小 蔡明貴校長）",
+      "type": "研討會發表",
+      "url": "https://aifed.now/con2027/?page_id=1469",
+      "desc": "班級經營｜幫導師草擬回覆家長的訊息，涵蓋客訴、學生衝突、疑似霸凌、受傷等情境；此頁是研討會介紹，附論文與影片。",
+      "added": "2026-12-18",
+      "extra": {
+        "label": "介紹影片",
+        "url": "https://youtu.be/qDROpEslAmY"
+      }
+    },
+    {
+      "id": "m070",
+      "cat": "agui",
+      "title": "隨機抽籤工具",
+      "source": "阿貴校長（新北市永福國小 蔡明貴校長）",
+      "type": "網頁工具",
+      "url": "https://ezschool.tw/tools/RandomDrawApp.html",
+      "desc": "課堂活動｜輸入號碼範圍或名單即可抽籤，可選抽過不重複或可重複，免登入、手機可用。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m071",
+      "cat": "agui",
+      "title": "阿貴校長的雲端分享平臺",
+      "source": "阿貴校長（新北市永福國小 蔡明貴校長）",
+      "type": "分享平臺",
+      "url": "https://go.emaker.tw/",
+      "desc": "作品分享｜老師把自製網頁、圖片、文件上傳分享，可瀏覽別人做好的小工具。",
+      "added": "2026-12-18"
     }
   ]
 }
