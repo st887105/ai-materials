@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v1.5",
+  "version": "v1.6",
   "updated": "2026-12-18",
   "categories": [
     {
@@ -41,6 +41,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v1.6",
+      "date": "2026-12-18",
+      "note": "上架阿剛老師的AI自製軟體地圖，另做導覽頁 kent/",
+      "added": [
+        "m008"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v1.5",
       "date": "2026-12-18",
@@ -201,13 +212,15 @@
       "id": "m008",
       "cat": "hub",
       "title": "阿剛老師的AI自製軟體地圖",
-      "source": "阿剛老師",
-      "type": "網站",
-      "url": "",
-      "desc": "170 個自製工具，依 AI、GAS、HTML 教學遊戲、測驗、特教等分類（原頁內嵌，網址待補）。",
-      "added": "2026-12-17",
-      "hidden": true,
-      "hiddenReason": "網址待補，補上後移除 hidden 再上架"
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "導覽頁",
+      "url": "https://st887105.github.io/ai-materials/kent/",
+      "desc": "阿剛老師用 AI 自製的 170 個免費工具，分 27 類。本專區做了導覽頁，依課堂互動、出題評量、備課、班級經營、影音、電腦教室挑出常用工具。",
+      "added": "2026-12-18",
+      "extra": {
+        "label": "阿剛老師原始軟體地圖",
+        "url": "https://filedn.com/laMtL9jmKf7JrDEQG0A6OPy/html/list/%E6%96%B0%E7%89%88%E4%BB%8B%E9%9D%A2%E8%A8%AD%E8%A8%881150813/index_view.html"
+      }
     },
     {
       "id": "m009",
