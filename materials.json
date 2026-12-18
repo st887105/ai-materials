@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v1.4",
+  "version": "v1.5",
   "updated": "2026-12-18",
   "categories": [
     {
@@ -41,6 +41,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v1.5",
+      "date": "2026-12-18",
+      "note": "AI 命題與評量新增 Leona 老師的「AI 互動評量網頁提示詞產生器」",
+      "added": [
+        "m020"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v1.4",
       "date": "2026-12-18",
@@ -319,6 +330,16 @@
       "type": "線上工具",
       "url": "https://cagoooo.github.io/Akai/tool/87/",
       "desc": "上傳課本照片或貼上文章，Gemini 依 PIRLS 四層次（提取、推論、詮釋整合、評估批判）出閱讀理解題並附解析，也有 Chrome 擴充套件可從網頁直接出題。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m020",
+      "cat": "exam",
+      "title": "AI 互動評量網頁提示詞產生器",
+      "source": "Leona 老師的 AI 實驗室",
+      "type": "線上工具",
+      "url": "https://sites.google.com/view/leonaai/ai-%E5%8D%94%E4%BD%9C%E5%B7%A5%E5%85%B7/%E4%BA%92%E5%8B%95%E8%A9%95%E9%87%8F%E6%8F%90%E7%A4%BA%E8%A9%9E%E7%94%A2%E7%94%9F%E5%99%A8",
+      "desc": "依學齡、科目、閱讀、評量、風格六步驟點選教學條件，組出可直接貼給 AI 的出題指令，讓 AI 做成互動評量網頁。",
       "added": "2026-12-18"
     }
   ]
