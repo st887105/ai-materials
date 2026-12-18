@@ -954,14 +954,10 @@
       "cat": "agui",
       "title": "網站設計 GPT 助理",
       "source": "阿貴校長（新北市永福國小 蔡明貴校長）",
-      "type": "ChatGPT GPT",
-      "url": "https://cc.emaker.tw/mkweb",
-      "desc": "教師網站｜輸入一句自我介紹，產生手機電腦都能看的個人網站程式碼，再自行換內容。",
-      "added": "2026-12-18",
-      "extra": {
-        "label": "翻轉教育介紹文",
-        "url": "https://flipedu.parenting.com.tw/article/010313"
-      }
+      "type": "介紹文章",
+      "url": "https://flipedu.parenting.com.tw/article/010313",
+      "desc": "教師網站｜輸入一句自我介紹，產生手機電腦都能看的個人網站程式碼，再自行換內容。連到翻轉教育的介紹文，文中有工具連結。",
+      "added": "2026-12-18"
     },
     {
       "id": "m066",
