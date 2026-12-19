@@ -1,7 +1,7 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v2.1",
-  "updated": "2026-12-18",
+  "version": "v2.2",
+  "updated": "2026-12-19",
   "categories": [
     {
       "id": "own",
@@ -40,6 +40,12 @@
       "desc": "新北市永福國小蔡明貴校長自製的 GPT 與網頁工具；GPT 要登入 ChatGPT 才能用"
     },
     {
+      "id": "akai",
+      "name": "阿凱老師教育工具",
+      "icon": "🧪",
+      "desc": "桃園市石門國小阿凱老師自製的 150 多款免費工具精選，依用途挑選；卡片連到他的介紹頁，再按「開啟」使用"
+    },
+    {
       "id": "exam",
       "name": "AI 命題與評量",
       "icon": "📝",
@@ -59,6 +65,31 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v2.2",
+      "date": "2026-12-19",
+      "note": "新增「阿凱老師教育工具」分類：工具總覽與 12 個精選工具，PIRLS 閱讀理解生成站 PRO 移入此分類",
+      "added": [
+        "m072",
+        "m073",
+        "m074",
+        "m075",
+        "m076",
+        "m077",
+        "m078",
+        "m079",
+        "m080",
+        "m081",
+        "m082",
+        "m083",
+        "m084"
+      ],
+      "changed": [
+        "m019"
+      ],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v2.1",
       "date": "2026-12-18",
@@ -672,16 +703,6 @@
       "added": "2026-12-17"
     },
     {
-      "id": "m019",
-      "cat": "exam",
-      "title": "PIRLS 閱讀理解生成站 PRO",
-      "source": "阿凱老師教育工具",
-      "type": "線上工具",
-      "url": "https://cagoooo.github.io/Akai/tool/87/",
-      "desc": "上傳課本照片或貼上文章，Gemini 依 PIRLS 四層次（提取、推論、詮釋整合、評估批判）出閱讀理解題並附解析，也有 Chrome 擴充套件可從網頁直接出題。",
-      "added": "2026-12-18"
-    },
-    {
       "id": "m020",
       "cat": "exam",
       "title": "AI 互動評量網頁提示詞產生器",
@@ -1030,6 +1051,150 @@
       "url": "https://go.emaker.tw/",
       "desc": "作品分享｜老師把自製網頁、圖片、文件上傳分享，可瀏覽別人做好的小工具。",
       "added": "2026-12-18"
+    },
+    {
+      "id": "m072",
+      "cat": "akai",
+      "title": "阿凱老師教育科技專區（工具總覽）",
+      "source": "阿凱老師（桃園市石門國小）",
+      "type": "工具總覽",
+      "url": "https://cagoooo.github.io/Akai/",
+      "desc": "阿凱老師 150 多款自製教學工具的總站，分實用工具、教學設計、教育遊戲、語文寫作等類，可搜尋、看排行榜，多數免註冊。下方卡片是本專區依用途挑出的常用工具。",
+      "added": "2026-12-19",
+      "extra": {
+        "label": "工具索引神器",
+        "url": "https://cagoooo.github.io/Akai/tool/100/"
+      }
+    },
+    {
+      "id": "m019",
+      "cat": "akai",
+      "title": "PIRLS 閱讀理解生成站 PRO",
+      "source": "阿凱老師（桃園市石門國小）",
+      "type": "線上工具",
+      "url": "https://cagoooo.github.io/Akai/tool/87/",
+      "desc": "出題評量｜上傳課本照片或貼上文章，Gemini 依 PIRLS 四層次（提取、推論、詮釋整合、評估批判）出閱讀理解題並附解析，也有 Chrome 擴充套件可從網頁直接出題。",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "m073",
+      "cat": "akai",
+      "title": "班級小管家",
+      "source": "阿凱老師（桃園市石門國小）",
+      "type": "網頁工具",
+      "url": "https://cagoooo.github.io/Akai/tool/10/",
+      "desc": "班級經營｜加扣分、抽籤、分組、計時集中在一個畫面，是他站上點擊最多的工具。",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "m074",
+      "cat": "akai",
+      "title": "單一抽籤系統",
+      "source": "阿凱老師（桃園市石門國小）",
+      "type": "網頁工具",
+      "url": "https://cagoooo.github.io/Akai/tool/17/",
+      "desc": "班級經營｜打開就能抽號碼，適合上課快速點人。",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "m075",
+      "cat": "akai",
+      "title": "學生即時投票系統",
+      "source": "阿凱老師（桃園市石門國小）",
+      "type": "網頁工具",
+      "url": "https://cagoooo.github.io/Akai/tool/3/",
+      "desc": "課堂互動｜老師出題，學生掃 QR Code 作答，結果即時顯示。",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "m076",
+      "cat": "akai",
+      "title": "剛好學：課堂互動 so easy",
+      "source": "阿凱老師（桃園市石門國小）",
+      "type": "網頁工具",
+      "url": "https://cagoooo.github.io/Akai/tool/11/",
+      "desc": "課堂互動｜多種互動模式的課堂平台，也能用 AI 把文章變成閱讀測驗。",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "m077",
+      "cat": "akai",
+      "title": "國小資訊科技教學駕駛艙",
+      "source": "阿凱老師（桃園市石門國小）",
+      "type": "教學入口",
+      "url": "https://cagoooo.github.io/Akai/tool/81/",
+      "desc": "資訊課｜三到六年級資訊課入口，簡報、影片、互動任務與評量放在一起。",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "m078",
+      "cat": "akai",
+      "title": "英打打字超互動遊戲",
+      "source": "阿凱老師（桃園市石門國小）",
+      "type": "網頁遊戲",
+      "url": "https://cagoooo.github.io/Akai/tool/61/",
+      "desc": "資訊課｜免安裝的英打遊戲，練指法和鍵盤位置。",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "m079",
+      "cat": "akai",
+      "title": "中文注音打字遊戲 Pro",
+      "source": "阿凱老師（桃園市石門國小）",
+      "type": "網頁遊戲",
+      "url": "https://cagoooo.github.io/Akai/tool/70/",
+      "desc": "資訊課｜給三、四年級的注音打字練習，分四個難度，有排行榜和成績單圖。",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "m080",
+      "cat": "akai",
+      "title": "禮堂、專科教室與平板車預約系統",
+      "source": "阿凱老師（桃園市石門國小）",
+      "type": "網頁工具",
+      "url": "https://cagoooo.github.io/Akai/tool/46/",
+      "desc": "校園行政｜線上預約禮堂、專科教室和 iPad 平板車，會檢查時段衝突。",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "m081",
+      "cat": "akai",
+      "title": "智慧校園報修系統",
+      "source": "阿凱老師（桃園市石門國小）",
+      "type": "網頁工具",
+      "url": "https://cagoooo.github.io/Akai/tool/53/",
+      "desc": "校園行政｜點校園平面圖就能報修，依類別通知資訊或事務組；自行架設要準備 Firebase 和 LINE 等服務。",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "m082",
+      "cat": "akai",
+      "title": "會議記錄自動產出平台 Pro",
+      "source": "阿凱老師（桃園市石門國小）",
+      "type": "AI 工具",
+      "url": "https://cagoooo.github.io/Akai/tool/84/",
+      "desc": "校園行政｜上傳會議錄音，AI 整理成逐字稿、重點與待辦，可匯出 Word 或 PDF。",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "m083",
+      "cat": "akai",
+      "title": "輔導紀錄小幫手",
+      "source": "阿凱老師（桃園市石門國小）",
+      "type": "AI 工具",
+      "url": "https://cagoooo.github.io/Akai/tool/132/",
+      "desc": "輔導紀錄｜把老師的零散筆記整理成正式輔導紀錄，送出前會把學生姓名換成代號、遮住電話身分證；可用自己的 Gemini 金鑰或複製到 Gemini 網頁版。",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "m084",
+      "cat": "akai",
+      "title": "校園點餐系統",
+      "source": "阿凱老師（桃園市石門國小）",
+      "type": "網頁工具",
+      "url": "https://cagoooo.github.io/Akai/tool/5/",
+      "desc": "校園活動｜校慶攤位用手機點餐、取號，廚房端看訂單。",
+      "added": "2026-12-19"
     }
   ]
 }
