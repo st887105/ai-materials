@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v2.2",
+  "version": "v2.3",
   "updated": "2026-12-19",
   "categories": [
     {
@@ -65,6 +65,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v2.3",
+      "date": "2026-12-19",
+      "note": "新增破音字教學影片（Muse.ai 分享）",
+      "added": [
+        "m085"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v2.2",
       "date": "2026-12-19",
@@ -1194,6 +1205,16 @@
       "type": "網頁工具",
       "url": "https://cagoooo.github.io/Akai/tool/5/",
       "desc": "校園活動｜校慶攤位用手機點餐、取號，廚房端看訂單。",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "m085",
+      "cat": "sites",
+      "title": "破音字教學 100 集（2）",
+      "source": "Muse.ai 影片分享",
+      "type": "影片",
+      "url": "https://muse.ai/s/po-yin-zi-jiao-xue-100ji-2-rxp734xvvxyxc8xn/YEHK0cFEdQeNBw5UMThTz9ny3yvCBZ56dWMBKTvEt2Y",
+      "desc": "國語｜破音字教學影片集，放在 Muse.ai 的分享頁，標題取自分享連結的名稱。",
       "added": "2026-12-19"
     }
   ]
