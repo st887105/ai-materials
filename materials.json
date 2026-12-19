@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v2.3",
+  "version": "v2.4",
   "updated": "2026-12-19",
   "categories": [
     {
@@ -65,6 +65,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v2.4",
+      "date": "2026-12-19",
+      "note": "新增軌島 RailIsland 台灣鐵道即時地圖",
+      "added": [
+        "m086"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v2.3",
       "date": "2026-12-19",
@@ -1216,6 +1227,20 @@
       "url": "https://muse.ai/s/po-yin-zi-jiao-xue-100ji-2-rxp734xvvxyxc8xn/YEHK0cFEdQeNBw5UMThTz9ny3yvCBZ56dWMBKTvEt2Y",
       "desc": "國語｜破音字教學影片集，放在 Muse.ai 的分享頁，標題取自分享連結的名稱。",
       "added": "2026-12-19"
+    },
+    {
+      "id": "m086",
+      "cat": "sites",
+      "title": "軌島 RailIsland：台灣鐵道即時地圖",
+      "source": "軌島（個人製作的鐵道網站）",
+      "type": "網站",
+      "url": "https://railisland.tw",
+      "desc": "鐵道｜台鐵、高鐵、捷運、輕軌和阿里山林鐵的即時列車地圖與時刻表，可查車站、車次、平交道，追蹤單一班車。基本功能免費、免登入，手機電腦都能用；部分進階功能要付費訂閱。",
+      "added": "2026-12-19",
+      "extra": {
+        "label": "Raco 的軌島教學頁",
+        "url": "https://claude.ai/artifact/Ngjiw1YEzRnDKsovPGDm2X"
+      }
     }
   ]
 }
