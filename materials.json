@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v2.5",
+  "version": "v2.6",
   "updated": "2026-12-20",
   "categories": [
     {
@@ -46,6 +46,12 @@
       "desc": "桃園市石門國小阿凱老師自製的 150 多款免費工具精選，依用途挑選；卡片連到他的介紹頁，再按「開啟」使用"
     },
     {
+      "id": "lichiaen",
+      "name": "李佳恩老師開源工具",
+      "icon": "🖥️",
+      "desc": "臺南大學附中李佳恩老師（Studio0808）自製的免費開源工具；有網頁版，也有要下載或在學校自架的，卡片上有寫"
+    },
+    {
       "id": "exam",
       "name": "AI 命題與評量",
       "icon": "📝",
@@ -65,6 +71,25 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v2.6",
+      "date": "2026-12-20",
+      "note": "新增「李佳恩老師開源工具」分類（6 項＋排課系統移入），以及 Padlet Arcade Wildcard",
+      "added": [
+        "m088",
+        "m089",
+        "m090",
+        "m091",
+        "m092",
+        "m093",
+        "m094"
+      ],
+      "changed": [
+        "m087"
+      ],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v2.5",
       "date": "2026-12-20",
@@ -1230,6 +1255,84 @@
       "added": "2026-12-19"
     },
     {
+      "id": "m087",
+      "cat": "lichiaen",
+      "title": "排課與調代課系統（公共程式平臺）",
+      "source": "李佳恩老師（國立臺南大學附屬高級中學）",
+      "type": "開源系統",
+      "url": "https://code.gov.tw/publicCodes/codeDetail?id=202612100953380281&lang=zh-TW",
+      "desc": "教務行政｜免費開源的中小學排課與調代課系統，已上架數位發展部公共程式平臺。可拖曳排課並即時檢查衝堂、自動排課、處理請假代課和三角調課、統計代課鐘點、列印課表。要用 Docker 在學校自己的電腦或 NAS 架設，資料不出校；作者另有 14 支操作示範影片。",
+      "added": "2026-12-20",
+      "extra": {
+        "label": "操作手冊",
+        "url": "https://begin0808.github.io/Course_Scheduling_System/"
+      }
+    },
+    {
+      "id": "m088",
+      "cat": "lichiaen",
+      "title": "ESP32 Lab（MicroPython 線上開發）",
+      "source": "李佳恩老師（國立臺南大學附屬高級中學）",
+      "type": "網頁工具",
+      "url": "https://begin0808.github.io/esp32Lab/",
+      "desc": "資訊課｜免安裝、免註冊的 ESP32 教學網站，用瀏覽器寫 MicroPython、透過 USB 燒錄上傳，內建範例、序列埠圖表、手機儀表板，也有 Gemini 寫程式的提示詞範本。部分電腦要先裝 CH340 或 CP210x 驅動程式。",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "m089",
+      "cat": "lichiaen",
+      "title": "QPhoneMirror 手機投影與螢幕錄影",
+      "source": "李佳恩老師（國立臺南大學附屬高級中學）",
+      "type": "Windows 免安裝",
+      "url": "https://github.com/begin0808/QPhoneMirror",
+      "desc": "錄教學影片｜Windows 10/11 免安裝工具：安卓用 USB 或 Wi-Fi 投影並用滑鼠鍵盤操控，iPhone/iPad 用內建的螢幕鏡像投到電腦；也能錄全螢幕、單一視窗或框選區域，收電腦聲音和麥克風，可暫停，沒有浮水印。作者附 VirusTotal 掃描結果，本專區沒有另外檢查。",
+      "added": "2026-12-20",
+      "extra": {
+        "label": "下載最新版",
+        "url": "https://github.com/begin0808/QPhoneMirror/releases"
+      }
+    },
+    {
+      "id": "m090",
+      "cat": "lichiaen",
+      "title": "運用 Gemini 於 K-12 教育的 100+ 種方法（繁中版）",
+      "source": "李佳恩老師（國立臺南大學附屬高級中學）",
+      "type": "網頁指南",
+      "url": "https://begin0808.github.io/Gemini_K12Education100/",
+      "desc": "Gemini 應用｜把 Google for Education 的英文官方簡報整理成繁體中文互動網站：25 款官方提示詞、Classroom 鷹架、PARTS 提示詞心法、提示詞庫和自訂 Gem 範例，免登入。",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "m091",
+      "cat": "lichiaen",
+      "title": "用臺灣開放資料學 RustGIS",
+      "source": "李佳恩老師（國立臺南大學附屬高級中學）",
+      "type": "教學網站原始碼",
+      "url": "https://github.com/begin0808/RustGIS-TW",
+      "desc": "社會與地理｜10 堂免安裝的繁體中文 GIS 課程，附臺灣範例資料、GIS 術語對照和 108 課綱對照。",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "m092",
+      "cat": "lichiaen",
+      "title": "橋梁結構設計師（繁中教學版）",
+      "source": "李佳恩老師（國立臺南大學附屬高級中學）",
+      "type": "開源專案",
+      "url": "https://github.com/begin0808/BridgeDesigner_TW",
+      "desc": "STEM｜桁架橋結構模擬的繁體中文教學版，可做 3D 載重測試、產生中文 PDF 報表。",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "m093",
+      "cat": "lichiaen",
+      "title": "VectorLine 圖片轉雷切線稿",
+      "source": "李佳恩老師（國立臺南大學附屬高級中學）",
+      "type": "開源專案",
+      "url": "https://github.com/begin0808/VectorLine",
+      "desc": "雷射切割｜把圖片轉成雷切用的 SVG 線稿，全部在瀏覽器本機處理，圖片不上傳。",
+      "added": "2026-12-20"
+    },
+    {
       "id": "m085",
       "cat": "sites",
       "title": "破音字教學 100 集（2）",
@@ -1254,17 +1357,17 @@
       }
     },
     {
-      "id": "m087",
-      "cat": "sites",
-      "title": "排課與調代課系統（公共程式平臺）",
-      "source": "李佳恩老師（國立臺南大學附屬高級中學）",
-      "type": "開源系統",
-      "url": "https://code.gov.tw/publicCodes/codeDetail?id=202612100953380281&lang=zh-TW",
-      "desc": "教務行政｜免費開源的中小學排課與調代課系統，已上架數位發展部公共程式平臺。可拖曳排課並即時檢查衝堂、自動排課、處理請假代課和三角調課、統計代課鐘點、列印課表。要用 Docker 在學校自己的電腦或 NAS 架設，資料不出校；作者另有 14 支操作示範影片。",
+      "id": "m094",
+      "cat": "exam",
+      "title": "Padlet Arcade Wildcard：AI 做課堂遊戲",
+      "source": "Padlet Arcade（李佳恩老師試用分享）",
+      "type": "線上工具",
+      "url": "https://arcade.padlet.com/create?game=wildcard",
+      "desc": "遊戲化評量｜用白話描述要考的觀念、選年級，也能上傳學習單，AI 就做出一款互動闖關遊戲，有即時排行榜，可再用對話微調。要登入 Padlet 帳號（可免費註冊）；據 2026 年 11 月的分享文，目前是 Beta、每週有免費製作額度。",
       "added": "2026-12-20",
       "extra": {
-        "label": "操作手冊",
-        "url": "https://begin0808.github.io/Course_Scheduling_System/"
+        "label": "範例：電路密室大逃脫",
+        "url": "https://arcade.padlet.com/game/RKMVv6Z9rA"
       }
     }
   ]
