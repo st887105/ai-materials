@@ -1,7 +1,7 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v2.4",
-  "updated": "2026-12-19",
+  "version": "v2.5",
+  "updated": "2026-12-20",
   "categories": [
     {
       "id": "own",
@@ -65,6 +65,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v2.5",
+      "date": "2026-12-20",
+      "note": "新增李佳恩老師的排課與調代課系統",
+      "added": [
+        "m087"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v2.4",
       "date": "2026-12-19",
@@ -1240,6 +1251,20 @@
       "extra": {
         "label": "Raco 的軌島教學頁",
         "url": "https://claude.ai/artifact/Ngjiw1YEzRnDKsovPGDm2X"
+      }
+    },
+    {
+      "id": "m087",
+      "cat": "sites",
+      "title": "排課與調代課系統（公共程式平臺）",
+      "source": "李佳恩老師（國立臺南大學附屬高級中學）",
+      "type": "開源系統",
+      "url": "https://code.gov.tw/publicCodes/codeDetail?id=202612100953380281&lang=zh-TW",
+      "desc": "教務行政｜免費開源的中小學排課與調代課系統，已上架數位發展部公共程式平臺。可拖曳排課並即時檢查衝堂、自動排課、處理請假代課和三角調課、統計代課鐘點、列印課表。要用 Docker 在學校自己的電腦或 NAS 架設，資料不出校；作者另有 14 支操作示範影片。",
+      "added": "2026-12-20",
+      "extra": {
+        "label": "操作手冊",
+        "url": "https://begin0808.github.io/Course_Scheduling_System/"
       }
     }
   ]
