@@ -1,7 +1,7 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v2.7",
-  "updated": "2026-12-21",
+  "version": "v2.6",
+  "updated": "2026-12-20",
   "categories": [
     {
       "id": "own",
@@ -71,17 +71,6 @@
     }
   ],
   "changelog": [
-    {
-      "version": "v2.7",
-      "date": "2026-12-21",
-      "note": "各校網站專區新增張書維的中文輸入法練習遊戲",
-      "added": [
-        "m095"
-      ],
-      "changed": [],
-      "hidden": [],
-      "removed": []
-    },
     {
       "version": "v2.6",
       "date": "2026-12-20",
@@ -1380,16 +1369,6 @@
         "label": "範例：電路密室大逃脫",
         "url": "https://arcade.padlet.com/game/RKMVv6Z9rA"
       }
-    },
-    {
-      "id": "m095",
-      "cat": "sites",
-      "title": "中文輸入法練習（打字方塊遊戲）",
-      "source": "張書維（張書維工作室）",
-      "type": "網頁遊戲",
-      "url": "https://game76420.github.io/cblocks/",
-      "desc": "一邊打中文一邊消掉落下方塊的打字遊戲，開瀏覽器就能玩、免安裝；要用鍵盤，電腦上玩較順手。",
-      "added": "2026-12-21"
     }
   ]
 }
