@@ -1,7 +1,7 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v2.6",
-  "updated": "2026-12-20",
+  "version": "v2.7",
+  "updated": "2026-12-22",
   "categories": [
     {
       "id": "own",
@@ -71,6 +71,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v2.7",
+      "date": "2026-12-22",
+      "note": "特教 AI 工具新增通用型學習輔助閱讀工具 2（測試版）",
+      "added": [
+        "m095"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v2.6",
       "date": "2026-12-20",
@@ -1369,6 +1380,16 @@
         "label": "範例：電路密室大逃脫",
         "url": "https://arcade.padlet.com/game/RKMVv6Z9rA"
       }
+    },
+    {
+      "id": "m095",
+      "cat": "sped",
+      "title": "通用型學習輔助閱讀工具 2（測試版）",
+      "source": "正知用火的高科技（Google 協作平台）",
+      "type": "下載程式（Windows／Mac）",
+      "url": "https://sites.google.com/view/techshop150/home/%E7%94%A8ai%E5%8D%94%E5%8A%A9%E8%80%81%E5%B8%AB/%E8%AA%B2%E5%A0%82%E5%B7%A5%E5%85%B7%E5%81%9A%E4%B8%AD%E5%AD%B8/%E9%80%9A%E7%94%A8%E5%9E%8B%E5%AD%B8%E7%BF%92%E8%BC%94%E5%8A%A9%E7%B3%BB%E7%B5%B1%E6%B8%AC%E8%A9%A6%E7%89%88",
+      "desc": "一對一伴讀與特教｜以通用設計為概念的閱讀工作台：匯入課本 PDF 後可放大、慢速逐句朗讀，師生雙手寫板共寫，學生用回饋按鈕或遊戲手把表達「不會、再講一次」，並截圖存成學習歷程。要下載壓縮檔、電腦需有 Python 3.8 以上，可離線使用；頁面標為測試版，本專區沒有另外檢查下載檔。",
+      "added": "2026-12-22"
     }
   ]
 }
