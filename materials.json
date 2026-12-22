@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v2.7",
+  "version": "v2.8",
   "updated": "2026-12-22",
   "categories": [
     {
@@ -71,6 +71,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v2.8",
+      "date": "2026-12-22",
+      "note": "AI 工具合集新增 HandBrake 影片轉檔軟體",
+      "added": [
+        "m096"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v2.7",
       "date": "2026-12-22",
@@ -1389,6 +1400,20 @@
       "type": "下載程式（Windows／Mac）",
       "url": "https://sites.google.com/view/techshop150/home/%E7%94%A8ai%E5%8D%94%E5%8A%A9%E8%80%81%E5%B8%AB/%E8%AA%B2%E5%A0%82%E5%B7%A5%E5%85%B7%E5%81%9A%E4%B8%AD%E5%AD%B8/%E9%80%9A%E7%94%A8%E5%9E%8B%E5%AD%B8%E7%BF%92%E8%BC%94%E5%8A%A9%E7%B3%BB%E7%B5%B1%E6%B8%AC%E8%A9%A6%E7%89%88",
       "desc": "一對一伴讀與特教｜以通用設計為概念的閱讀工作台：匯入課本 PDF 後可放大、慢速逐句朗讀，師生雙手寫板共寫，學生用回饋按鈕或遊戲手把表達「不會、再講一次」，並截圖存成學習歷程。要下載壓縮檔、電腦需有 Python 3.8 以上，可離線使用。這套系統列在新北市教育局「AI 智能團就是你」11/25–12/1 梯次通過名單（實作成果類，名單上是永和國中高靖岳老師）。頁面標為測試版，本專區沒有另外檢查下載檔。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m096",
+      "cat": "hub",
+      "title": "HandBrake 影片轉檔與壓縮",
+      "source": "HandBrake（開源專案）",
+      "type": "免費開源軟體",
+      "url": "https://github.com/HandBrake/HandBrake",
+      "extra": {
+        "label": "下載最新版",
+        "url": "https://github.com/HandBrake/HandBrake/releases/latest"
+      },
+      "desc": "錄教學影片｜免費開源的影片轉檔軟體，可把各種影片轉成 MP4 並壓小檔案，有現成的手機、網頁用預設值，Windows、Mac、Linux 都有。最新版 1.12.0 在 2026-12-20 發布；Windows 版要先安裝微軟 .NET Desktop Runtime 10.0。",
       "added": "2026-12-22"
     }
   ]
