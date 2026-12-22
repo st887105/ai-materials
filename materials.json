@@ -1413,7 +1413,7 @@
         "label": "下載最新版",
         "url": "https://github.com/HandBrake/HandBrake/releases/latest"
       },
-      "desc": "錄教學影片｜免費開源的影片轉檔軟體，可把各種影片轉成 MP4 並壓小檔案，有現成的手機、網頁用預設值，Windows、Mac、Linux 都有。最新版 1.12.0 在 2026-12-20 發布；Windows 版要先安裝微軟 .NET Desktop Runtime 10.0。",
+      "desc": "錄教學影片｜免費開源的影片轉檔軟體，可把各種影片轉成 MP4 並壓小檔案，Windows、Mac、Linux 都有。最新版 1.12.0 在 2026-12-20 發布；Windows 版要先安裝微軟 .NET Desktop Runtime 10.0。",
       "added": "2026-12-22"
     }
   ]
