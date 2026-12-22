@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v3.1",
+  "version": "v3.2",
   "updated": "2026-12-22",
   "categories": [
     {
@@ -61,7 +61,7 @@
       "id": "cce",
       "name": "氣候變遷教案庫（教育部計畫）",
       "icon": "🌍",
-      "desc": "教育部資科司「115 年中小學氣候變遷教育推動計畫」（臺北市立大學執行）的開源教案，CC BY-SA 4.0 可自由改編；網站標「測試中」，教材用 AI 協助產生、仍在試教修正。下方先挑國小中高（9–12 歲）的氣候科學主題"
+      "desc": "教育部資科司「115 年中小學氣候變遷教育推動計畫」（臺北市立大學執行）的開源教案，CC BY-SA 4.0 可自由改編；網站標「測試中」，教材用 AI 協助產生、仍在試教修正。下方收錄國小中高（9–12 歲）全部 34 個教案包，依 6 大主題排列"
     },
     {
       "id": "exam",
@@ -83,6 +83,46 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v3.2",
+      "date": "2026-12-22",
+      "note": "氣候變遷教案庫補齊主題 2～6 的國小中高教案（28 包）",
+      "added": [
+        "m109",
+        "m110",
+        "m111",
+        "m112",
+        "m113",
+        "m114",
+        "m115",
+        "m116",
+        "m117",
+        "m118",
+        "m119",
+        "m120",
+        "m121",
+        "m122",
+        "m123",
+        "m124",
+        "m125",
+        "m126",
+        "m127",
+        "m128",
+        "m129",
+        "m130",
+        "m131",
+        "m132",
+        "m133",
+        "m134",
+        "m135",
+        "m136"
+      ],
+      "changed": [
+        "cce 分類說明"
+      ],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v3.1",
       "date": "2026-12-22",
@@ -1594,6 +1634,286 @@
       "type": "教案組合包",
       "url": "https://community.cce.tw/package/1.6-III/",
       "desc": "國小中高｜氣候科學主題「再生能源與化石燃料」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m109",
+      "cat": "cce",
+      "title": "2.1-III 自然環境",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/2.1-III/",
+      "desc": "國小中高｜生態系與生物多樣性主題「自然環境」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m110",
+      "cat": "cce",
+      "title": "2.2-III 生物多樣性的演化：過去、現在與未來",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/2.2-III/",
+      "desc": "國小中高｜生態系與生物多樣性主題「生物多樣性的演化：過去、現在與未來」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m111",
+      "cat": "cce",
+      "title": "2.3-III 生態系、生物多樣性與生態系服務",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/2.3-III/",
+      "desc": "國小中高｜生態系與生物多樣性主題「生態系、生物多樣性與生態系服務」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m112",
+      "cat": "cce",
+      "title": "2.4-III 人類與自然的關係：馴化與農業",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/2.4-III/",
+      "desc": "國小中高｜生態系與生物多樣性主題「人類與自然的關係：馴化與農業」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m113",
+      "cat": "cce",
+      "title": "2.5-III 人為活動造成的生物多樣性流失與後果",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/2.5-III/",
+      "desc": "國小中高｜生態系與生物多樣性主題「人為活動造成的生物多樣性流失與後果」，附參考教案、互動學習單和簡報，另有 3D 遊戲「幫動物，接回一條路」可搭配。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m114",
+      "cat": "cce",
+      "title": "2.6-III 與自然重新連結並保護自然：原住民智慧、動物溝通與瀕危物種復育",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/2.6-III/",
+      "desc": "國小中高｜生態系與生物多樣性主題「與自然重新連結並保護自然：原住民智慧、動物溝通與瀕危物種復育」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m115",
+      "cat": "cce",
+      "title": "3.1-III 當代氣候不平等",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/3.1-III/",
+      "desc": "國小中高｜氣候正義主題「當代氣候不平等」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m116",
+      "cat": "cce",
+      "title": "3.2-III 社會決定因素：氣候不正義與弱勢群體",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/3.2-III/",
+      "desc": "國小中高｜氣候正義主題「社會決定因素：氣候不正義與弱勢群體」，附參考教案、互動學習單和簡報，另有 3D 遊戲「涼爽的路」可搭配。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m117",
+      "cat": "cce",
+      "title": "3.3-III 歷史經濟與政治歷程：殖民、工業化與今日的氣候不正義",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/3.3-III/",
+      "desc": "國小中高｜氣候正義主題「歷史經濟與政治歷程：殖民、工業化與今日的氣候不正義」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m118",
+      "cat": "cce",
+      "title": "3.4-III 轉型的未來：公平、綠色、眾人有份",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/3.4-III/",
+      "desc": "國小中高｜氣候正義主題「轉型的未來：公平、綠色、眾人有份」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m119",
+      "cat": "cce",
+      "title": "4.1-III 氣候變遷的社會影響",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/4.1-III/",
+      "desc": "國小中高｜韌性建構主題「氣候變遷的社會影響」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m120",
+      "cat": "cce",
+      "title": "4.2-III 應對氣候影響：安全與復原力策略",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/4.2-III/",
+      "desc": "國小中高｜韌性建構主題「應對氣候影響：安全與復原力策略」，附參考教案、互動學習單和簡報，另有 3D 遊戲「一場雨，兩條路」可搭配。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m121",
+      "cat": "cce",
+      "title": "4.3-III 氣候焦慮與建設性應對",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/4.3-III/",
+      "desc": "國小中高｜韌性建構主題「氣候焦慮與建設性應對」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m122",
+      "cat": "cce",
+      "title": "4.4-III 互聯的力量：人類、自然與建造系統相互依存",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/4.4-III/",
+      "desc": "國小中高｜韌性建構主題「互聯的力量：人類、自然與建造系統相互依存」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m123",
+      "cat": "cce",
+      "title": "4.5-III 緊迫性與學校社群行動",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/4.5-III/",
+      "desc": "國小中高｜韌性建構主題「緊迫性與學校社群行動」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m124",
+      "cat": "cce",
+      "title": "4.6-III 應對氣候錯誤／虛假訊息 — 我們是真相偵探",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/4.6-III/",
+      "desc": "國小中高｜韌性建構主題「應對氣候錯誤／虛假訊息 — 我們是真相偵探」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m125",
+      "cat": "cce",
+      "title": "5.1-III 經濟成長與發展：自然資源有限，善用才能永續",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/5.1-III/",
+      "desc": "國小中高｜後碳經濟主題「經濟成長與發展：自然資源有限，善用才能永續」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m126",
+      "cat": "cce",
+      "title": "5.2-III 循環經濟與日常生活",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/5.2-III/",
+      "desc": "國小中高｜後碳經濟主題「循環經濟與日常生活」，附參考教案、互動學習單和簡報，另有 3D 遊戲「產品回家之後」可搭配。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m127",
+      "cat": "cce",
+      "title": "5.3-III 氣候變遷與我們的經濟：極端天氣的代價",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/5.3-III/",
+      "desc": "國小中高｜後碳經濟主題「氣候變遷與我們的經濟：極端天氣的代價」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m128",
+      "cat": "cce",
+      "title": "5.4-III 能源消耗與碳排放：再生 vs 非再生能源",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/5.4-III/",
+      "desc": "國小中高｜後碳經濟主題「能源消耗與碳排放：再生 vs 非再生能源」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m129",
+      "cat": "cce",
+      "title": "5.5-III 我們在後碳經濟中的角色：負責任的消費與延長物品壽命",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/5.5-III/",
+      "desc": "國小中高｜後碳經濟主題「我們在後碳經濟中的角色：負責任的消費與延長物品壽命」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m130",
+      "cat": "cce",
+      "title": "6.1-III 與自然連結 — 感官、情感與行動的六條路徑",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/6.1-III/",
+      "desc": "國小中高｜永續生活型態主題「與自然連結 — 感官、情感與行動的六條路徑」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m131",
+      "cat": "cce",
+      "title": "6.2-III 再生能源的使用",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/6.2-III/",
+      "desc": "國小中高｜永續生活型態主題「再生能源的使用」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m132",
+      "cat": "cce",
+      "title": "6.3-III 負責任的消費",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/6.3-III/",
+      "desc": "國小中高｜永續生活型態主題「負責任的消費」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m133",
+      "cat": "cce",
+      "title": "6.4-III 永續的生活空間",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/6.4-III/",
+      "desc": "國小中高｜永續生活型態主題「永續的生活空間」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m134",
+      "cat": "cce",
+      "title": "6.5-III 永續交通（Sustainable Mobility）",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/6.5-III/",
+      "desc": "國小中高｜永續生活型態主題「永續交通（Sustainable Mobility）」，附參考教案、互動學習單和簡報。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m135",
+      "cat": "cce",
+      "title": "6.6-III 永續飲食：對環境影響小、又健康又經濟",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/6.6-III/",
+      "desc": "國小中高｜永續生活型態主題「永續飲食：對環境影響小、又健康又經濟」，附參考教案、互動學習單和簡報，另有 3D 遊戲「一人一半，怎麼切？」可搭配。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m136",
+      "cat": "cce",
+      "title": "6.7-III 永續廢棄物處理實踐",
+      "source": "氣候變遷教案社群 community.cce.tw（臺北市立大學）",
+      "type": "教案組合包",
+      "url": "https://community.cce.tw/package/6.7-III/",
+      "desc": "國小中高｜永續生活型態主題「永續廢棄物處理實踐」，附參考教案、互動學習單和簡報。",
       "added": "2026-12-22"
     }
   ]
