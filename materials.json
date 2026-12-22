@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v2.8",
+  "version": "v2.9",
   "updated": "2026-12-22",
   "categories": [
     {
@@ -71,6 +71,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v2.9",
+      "date": "2026-12-22",
+      "note": "AI 命題與評量新增 OMR 極速答案卡讀卡系統",
+      "added": [
+        "m097"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v2.8",
       "date": "2026-12-22",
@@ -1414,6 +1425,20 @@
         "url": "https://github.com/HandBrake/HandBrake/releases/latest"
       },
       "desc": "錄教學影片｜免費開源的影片轉檔軟體，可把各種影片轉成 MP4 並壓小檔案，Windows、Mac、Linux 都有。最新版 1.12.0 在 2026-12-20 發布；Windows 版要先安裝微軟 .NET Desktop Runtime 10.0。",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "m097",
+      "cat": "exam",
+      "title": "OMR 極速答案卡讀卡系統",
+      "source": "華爸的數位魔法（華爸，物理老師）",
+      "type": "網頁工具",
+      "url": "https://scoringsystem-psi.vercel.app/",
+      "extra": {
+        "label": "作者的工具入口",
+        "url": "https://huahua-tools-portal.vercel.app/"
+      },
+      "desc": "批改評量｜不用讀卡機，印出它的答案卡，再用手機鏡頭掃描就自動計分，可統計各題答對率與選項分布、匯出 Excel。單機版免登入，在瀏覽器裡判讀；另有筆電到手機的 6 碼試卷接力，以及連到自己 Google 試算表成績系統的模式。",
       "added": "2026-12-22"
     }
   ]
