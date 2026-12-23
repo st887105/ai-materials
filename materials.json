@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v3.3",
+  "version": "v3.4",
   "updated": "2026-12-23",
   "categories": [
     {
@@ -83,6 +83,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v3.4",
+      "date": "2026-12-23",
+      "note": "各校網站專區新增「數學任務島」",
+      "added": [
+        "m138"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v3.3",
       "date": "2026-12-23",
@@ -1493,6 +1504,16 @@
       "type": "互動網頁",
       "url": "https://muse.ai/s/kang-xuan-san-wu-liu-nian-ji-e7f79df2-xhx0703hgdp4t/ZQA0IYWCI2PICyP3C8SYuCaAgc_bywyjP3egAF6rq1Q",
       "desc": "國語｜康軒、翰林、南一三家版本，一到六年級、上下學期（頁面標 114 下），依課次做互動學習（教學卡、筆順描寫、報讀）、遊戲闖關、計時考試和交卷解析，也能輸出 Word／PDF 學習單；有注音開關、教師版看答案、學障大字注音和錯題本。不用登入就能看各課內容；Muse.ai 標示這是使用者自製、未經驗證的內容。",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "m138",
+      "cat": "sites",
+      "title": "數學任務島（國小一到六年級）",
+      "source": "蘇姿樺老師（屏東縣口社國小，頁面署名）",
+      "type": "互動網頁",
+      "url": "https://math-pizza-grade3.e8950030.chatgpt.site/",
+      "desc": "數學｜一到六年級各有一個情境關卡，例如三年級「披薩店救援」練分數、等分、除法與餘數。每個年級有常考任務、遊戲與歷屆題、暖身遊戲、116 年考試模擬和紙本教材，另有投影模式、掃碼進關和離線版下載。網頁放在 ChatGPT 的分享網址上。",
       "added": "2026-12-23"
     },
     {
