@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>車城國小｜AI教材專區</title>
-<meta name="claude:search" content="給國小老師的 AI 教材目錄，依分類收錄 Gemini 與 Gem 應用、AI 工具合集、阿剛老師自製工具精選、松禧老師教學日誌精選、阿貴校長的 AI 工具、阿凱老師教育工具、李佳恩老師開源工具、華爸的數位魔法、氣候變遷教案庫、AI 命題與評量、特教 AI 工具。可搜尋、依分類篩選、點卡片看說明並開啟連結，頂端列出最新新增的教材。">
+<meta name="claude:search" content="給國小老師的 AI 教材目錄，依分類收錄 Gemini 與 Gem 應用、AI 工具合集、阿剛老師自製工具精選、松禧老師教學日誌精選、阿貴校長的 AI 工具、阿凱老師教育工具、李佳恩老師開源工具、華爸的數位魔法、氣候變遷教案庫、AI 命題與評量、特教 AI 工具。可搜尋、依分類篩選、點卡片標題或「開啟教材」按鈕直接在新分頁開啟連結，頂端列出最新新增的教材。">
 <meta name="description" content="車城國小 AI 教材專區：AI 備課、命題與特教工具整理。">
 <style>
   :root{
@@ -38,9 +38,13 @@
   details.cat>summary .arrow{transition:transform .2s}
   details.cat[open]>summary .arrow{transform:rotate(90deg)}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;padding:0 14px 16px}
-  .card{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff;display:flex;flex-direction:column;gap:6px;cursor:pointer;transition:transform .12s,box-shadow .12s}
-  .card:hover,.card:focus-visible{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.08);outline:none}
+  .card{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff;display:flex;flex-direction:column;gap:6px;transition:transform .12s,box-shadow .12s}
+  .card:hover,.card:focus-within{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.08)}
   .card h3{margin:0;font-size:1rem;line-height:1.4}
+  .card h3 a{text-decoration:none}
+  .card h3 a:hover,.card h3 a:focus-visible{text-decoration:underline;color:#8a6400}
+  .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+  .acts .btn{padding:7px 12px;font-size:.88rem}
   .meta{display:flex;gap:6px;flex-wrap:wrap;font-size:.78rem}
   .tag{background:#f1efe8;border-radius:6px;padding:1px 8px;color:var(--muted)}
   .tag.new{background:var(--pink);color:#fff}
@@ -50,12 +54,6 @@
   /* Skeleton */
   .sk{height:110px;border-radius:12px;background:linear-gradient(90deg,#eee 25%,#f7f7f7 50%,#eee 75%);background-size:200% 100%;animation:sh 1.2s infinite}
   @keyframes sh{to{background-position:-200% 0}}
-  /* Modal */
-  .modal{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:center;justify-content:center;padding:16px;z-index:20}
-  .modal.show{display:flex}
-  .box{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:20px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
-  .box h3{margin:0 0 6px}
-  .box .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
   .btn{border:none;border-radius:10px;padding:10px 14px;font-size:.95rem;cursor:pointer;text-decoration:none;display:inline-block}
   .btn.primary{background:var(--accent);color:var(--accent-ink);font-weight:700}
   .btn.ghost{background:#f1efe8;color:var(--ink)}
@@ -73,14 +71,12 @@
     details.cat>summary .desc{flex-basis:100%;order:3;font-size:.8rem}
     .grid{grid-template-columns:minmax(0,1fr);padding:0 10px 12px}
     .chip{padding:6px 10px;font-size:.84rem}
-    .box{position:fixed;left:0;right:0;bottom:0;border-radius:16px 16px 0 0;max-width:none}
-    .modal{align-items:flex-end;padding:0}
   }
 </style>
 </head>
 <body>
 <header>
-  <h1>車城國小｜AI教材專區<span class="badge" id="ver">v3.4</span></h1>
+  <h1>車城國小｜AI教材專區<span class="badge" id="ver">v3.5</span></h1>
   <p>給老師的 AI 備課、命題與特教工具 · 更新 <span id="upd">—</span></p>
 </header>
 <a id="openFull" class="openfull" href="https://st887105.github.io/ai-materials/" target="_blank" rel="noopener" hidden>📱 在新分頁開啟完整網站 ↗</a>
@@ -106,14 +102,6 @@
   <details><summary>更新紀錄</summary><ul id="log"></ul></details>
 </footer>
 
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
-  <div class="box">
-    <h3 id="mTitle"></h3>
-    <div class="meta" id="mMeta"></div>
-    <p id="mDesc" style="margin:10px 0 0"></p>
-    <div class="row" id="mBtns"></div>
-  </div>
-</div>
 <div class="toast" id="toast"></div>
 
 <script>
@@ -160,7 +148,9 @@
     data.categories.forEach(c => {
       const g = byCat[c.id]; if (!g) return;
       if (g.length > 3) lines.push(`<li><a href="#" data-goto="${esc(c.id)}">${esc(c.icon)} ${esc(c.name)}：新增 ${g.length} 項，點此查看</a></li>`);
-      else g.forEach(i => lines.push(`<li><a href="#" data-id="${esc(i.id)}">${esc(i.title)}</a></li>`));
+      else g.forEach(i => lines.push(i.url
+        ? `<li><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)} ↗</a></li>`
+        : `<li>${esc(i.title)}（網址整理中）</li>`));
     });
     $("#newList").innerHTML = lines.join("");
     $("#newBox").hidden = false;
@@ -176,13 +166,24 @@
   });
   $("#q").addEventListener("input", render);
 
+  // 卡片標題和「開啟教材」都是真正的連結，直接開新分頁；不再靠彈出視窗
+  // （嵌入協作平台時框架很高，固定定位的彈出視窗會跑到畫面外，看起來像點不開）
   function card(i){
     const isNew = i.added === latest;
-    return `<div class="card" tabindex="0" data-id="${esc(i.id)}">
-      <h3>${esc(i.title)}</h3>
+    const u = esc(i.url);
+    const title = i.url ? `<a href="${u}" target="_blank" rel="noopener">${esc(i.title)}</a>` : esc(i.title);
+    const acts = [];
+    acts.push(i.url
+      ? `<a class="btn primary" href="${u}" target="_blank" rel="noopener">開啟教材 ↗</a>`
+      : `<span class="btn primary" aria-disabled="true">網址整理中</span>`);
+    if (i.extra && i.extra.url) acts.push(`<a class="btn ghost" href="${esc(i.extra.url)}" target="_blank" rel="noopener">${esc(i.extra.label)} ↗</a>`);
+    if (i.url) acts.push(`<button class="btn ghost" type="button" data-copy="${u}">複製連結</button>`);
+    return `<div class="card">
+      <h3>${title}</h3>
       <div class="meta"><span class="tag">${esc(i.type)}</span>${isNew?'<span class="tag new">NEW</span>':''}
         <span class="tag src" tabindex="0" data-tip="來源：${esc(i.source)}">${esc(i.source)}</span></div>
-      <p>${esc(i.desc)}</p></div>`;
+      <p>${esc(i.desc)}</p>
+      <div class="acts">${acts.join("")}</div></div>`;
   }
 
   function render(){
@@ -199,23 +200,6 @@
     $("#list").innerHTML = html || '<div class="empty">找不到符合的教材。</div>';
   }
 
-  function openModal(id){
-    const i = data.items.find(x => x.id === id); if(!i) return;
-    $("#mTitle").textContent = i.title;
-    $("#mMeta").innerHTML = `<span class="tag">${esc(i.type)}</span><span class="tag">來源：${esc(i.source)}</span><span class="tag">加入 ${esc(i.added)}</span>`;
-    $("#mDesc").textContent = i.desc;
-    const btns = [];
-    btns.push(i.url
-      ? `<a class="btn primary" href="${esc(i.url)}" target="_blank" rel="noopener">開啟教材 ↗</a>`
-      : `<span class="btn primary" aria-disabled="true">網址整理中</span>`);
-    if (i.extra && i.extra.url) btns.push(`<a class="btn ghost" href="${esc(i.extra.url)}" target="_blank" rel="noopener">${esc(i.extra.label)} ↗</a>`);
-    if (i.url) btns.push(`<button class="btn ghost" data-copy="${esc(i.url)}">複製連結</button>`);
-    btns.push(`<button class="btn ghost" data-close>關閉</button>`);
-    $("#mBtns").innerHTML = btns.join("");
-    $("#modal").classList.add("show");
-  }
-  function closeModal(){ $("#modal").classList.remove("show"); }
-
   document.addEventListener("click", async e => {
     const g = e.target.closest("#newList a[data-goto]");
     if (g){
@@ -225,9 +209,6 @@
       $("#list").scrollIntoView({behavior:"smooth", block:"start"});
       return;
     }
-    const c = e.target.closest(".card, #newList a");
-    if (c){ e.preventDefault(); openModal(c.dataset.id); return; }
-    if (e.target.matches("[data-close]") || e.target.id === "modal") closeModal();
     const cp = e.target.closest("[data-copy]");
     if (cp){
       const url = cp.dataset.copy;
@@ -235,10 +216,6 @@
       catch { const ta = document.createElement("textarea"); ta.value = url; document.body.appendChild(ta); ta.select();
               try { document.execCommand("copy"); toast("已複製連結"); } catch { toast("無法複製，請長按連結"); } ta.remove(); }
     }
-  });
-  document.addEventListener("keydown", e => {
-    if (e.key === "Escape") closeModal();
-    if (e.key === "Enter" && e.target.classList.contains("card")) openModal(e.target.dataset.id);
   });
 
   render();
