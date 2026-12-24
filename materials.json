@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v3.5",
+  "version": "v3.6",
   "updated": "2026-12-24",
   "categories": [
     {
@@ -83,6 +83,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v3.6",
+      "date": "2026-12-24",
+      "note": "網頁不再顯示更新紀錄（紀錄只留在 materials.json）",
+      "added": [],
+      "changed": [
+        "頁尾"
+      ],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v3.5",
       "date": "2026-12-24",
