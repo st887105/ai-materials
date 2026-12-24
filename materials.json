@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v3.6",
+  "version": "v3.7",
   "updated": "2026-12-24",
   "categories": [
     {
@@ -83,6 +83,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v3.7",
+      "date": "2026-12-24",
+      "note": "新增 Gemini 命題技能架構師",
+      "added": [
+        "m139"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v3.6",
       "date": "2026-12-24",
@@ -1553,6 +1564,16 @@
         "label": "範例：電路密室大逃脫",
         "url": "https://arcade.padlet.com/game/RKMVv6Z9rA"
       }
+    },
+    {
+      "id": "m139",
+      "cat": "exam",
+      "title": "命題技能架構師（Gemini 技能）",
+      "source": "數位敘事力期刊（Instagram 分享）",
+      "type": "Gemini 技能",
+      "url": "https://gemini.google.com/customize/skills/d/1qCf6Z_ZhAFQ2LX90e3ZfWP53PnF9Inlb",
+      "desc": "幫老師做出「自己專用的出題技能」：分三步驟問清楚考試對象、題型、題數和配圖需求，可上傳考古題或考卷格式當範本，最後封裝成專屬命題技能並試出一題驗收。支援 108 課綱素養題與華語文 TOCFL。要登入 Google，按「加入技能」才能用；作者建議用 Pro／Thinking 模型。",
+      "added": "2026-12-24"
     },
     {
       "id": "m095",
