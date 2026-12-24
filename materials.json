@@ -1,7 +1,7 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v3.7",
-  "updated": "2026-12-24",
+  "version": "v3.8",
+  "updated": "2026-12-25",
   "categories": [
     {
       "id": "own",
@@ -83,6 +83,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v3.8",
+      "date": "2026-12-25",
+      "note": "新增車城國小｜命題技能工坊",
+      "added": [
+        "m140"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v3.7",
       "date": "2026-12-24",
@@ -543,6 +554,16 @@
       "url": "https://sites.google.com/cces.ptc.edu.tw/cces10801/%E5%B0%BC%E5%B0%BC%E5%AD%B8%E8%B3%87%E8%A8%8A/%E8%87%AA%E7%94%B1%E8%BB%9F%E9%AB%94/ai/google-gemini/google-gemini-ai%E6%95%99%E8%82%B2%E6%8C%87%E4%BB%A4-%E5%B7%A5%E5%85%B7%E6%9F%A5%E8%A9%A2%E7%B6%B2%E7%AB%99",
       "desc": "本站整理的 Gemini 教育用指令與工具查詢頁。",
       "added": "2026-12-17"
+    },
+    {
+      "id": "m140",
+      "cat": "own",
+      "title": "車城國小｜命題技能工坊",
+      "source": "車城國小資訊老師",
+      "type": "網站",
+      "url": "https://st887105.github.io/20261225/",
+      "desc": "老師勾選考試對象、題型、題數和命題規則，網站幫你組好命題提示詞，複製到 Gemini 就能出題，也能存成自己的 Gemini 技能。不用登入、不用金鑰。構想來自數位敘事力期刊的「命題技能架構師」，由吉德老師重新設計。",
+      "added": "2026-12-25"
     },
     {
       "id": "m003",
