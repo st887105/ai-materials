@@ -1,7 +1,7 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v3.9",
-  "updated": "2026-12-26",
+  "version": "v4.0",
+  "updated": "2026-12-27",
   "categories": [
     {
       "id": "own",
@@ -89,6 +89,18 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v4.0",
+      "date": "2026-12-27",
+      "note": "新增中年碼農 AI 省時小工具第 2、3 篇",
+      "added": [
+        "m150",
+        "m151"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v3.9",
       "date": "2026-12-26",
@@ -1636,6 +1648,30 @@
       },
       "desc": "錄教學影片｜免費開源的影片轉檔軟體，可把各種影片轉成 MP4 並壓小檔案，Windows、Mac、Linux 都有。最新版 1.12.0 在 2026-12-20 發布；Windows 版要先安裝微軟 .NET Desktop Runtime 10.0。",
       "added": "2026-12-22"
+    },
+    {
+      "id": "m150",
+      "cat": "hub",
+      "title": "AI 省時小工具（2）註冊 GitHub 並開啟兩步驟驗證",
+      "source": "中年碼農（中年碼農的職場奇妙冒險）",
+      "type": "圖文教學",
+      "url": "https://coder-adventure.pages.dev/posts/ai-tools/github-signup-2fa/",
+      "desc": "自架網站前置｜一步步註冊 GitHub 帳號，用手機驗證器 App 開啟兩步驟驗證，並提醒保存救援碼。要準備 Email、手機和電腦；GitHub 規定 13 歲以上才能開帳號，不適合直接讓國小學生自己註冊。",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "m151",
+      "cat": "hub",
+      "title": "AI 省時小工具（3）用 ChatGPT 串接 GitHub 做個人網站",
+      "source": "中年碼農（中年碼農的職場奇妙冒險）",
+      "type": "圖文教學",
+      "url": "https://coder-adventure.pages.dev/posts/ai-tools/chatgpt-github-pages-website/",
+      "desc": "不會寫程式也能架站｜在 ChatGPT 設定裡連上 GitHub，請 ChatGPT 規劃並產生個人介紹網站，直接寫進 GitHub，開「帳號.github.io」就上線，不用買主機和網域。要先有 GitHub 帳號（見第 2 篇）和 ChatGPT 帳號；原文沒寫要不要付費方案，建議用電腦操作。",
+      "added": "2026-12-27",
+      "extra": {
+        "label": "先看第 2 篇：註冊 GitHub",
+        "url": "https://coder-adventure.pages.dev/posts/ai-tools/github-signup-2fa/"
+      }
     },
     {
       "id": "m097",
