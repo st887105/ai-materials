@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v4.2",
+  "version": "v4.3",
   "updated": "2026-12-28",
   "categories": [
     {
@@ -89,6 +89,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v4.3",
+      "date": "2026-12-28",
+      "note": "新增法蘭斯琴譜工坊",
+      "added": [
+        "m154"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v4.2",
       "date": "2026-12-28",
@@ -1717,6 +1728,20 @@
       "extra": {
         "label": "先看第 2 篇：註冊 GitHub",
         "url": "https://coder-adventure.pages.dev/posts/ai-tools/github-signup-2fa/"
+      }
+    },
+    {
+      "id": "m154",
+      "cat": "hub",
+      "title": "法蘭斯琴譜工坊",
+      "source": "法蘭斯（教學手冊署名，台灣高雄）",
+      "type": "網頁工具",
+      "url": "https://fustyles.github.io/creativeProjects/piano-score-studio.html",
+      "desc": "在瀏覽器裡寫五線譜和歌詞，可轉簡譜、播放、跟著節拍器練習與錄音，也能匯入匯出 MusicXML、MIDI，輸出 MP3／WAV 或列印。自動伴奏與和弦判斷不用 AI；作曲、編曲、聽音扒譜、辨識樂譜圖片和寫詞要填自己的 Gemini API 金鑰（Google AI Studio 申請）。免登入，作品存在自己的瀏覽器。",
+      "added": "2026-12-28",
+      "extra": {
+        "label": "使用教學手冊（PDF）",
+        "url": "https://fustyles.github.io/creativeProjects/piano-score-studio.pdf"
       }
     },
     {
