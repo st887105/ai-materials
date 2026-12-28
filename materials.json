@@ -1,7 +1,7 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v4.3",
-  "updated": "2026-12-28",
+  "version": "v4.4",
+  "updated": "2026-12-29",
   "categories": [
     {
       "id": "own",
@@ -89,6 +89,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v4.4",
+      "date": "2026-12-29",
+      "note": "新增計畫結報小幫手",
+      "added": [
+        "m155"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v4.3",
       "date": "2026-12-28",
@@ -1657,6 +1668,16 @@
         "label": "國語考卷產生器",
         "url": "https://zeroegg.tw/tools/exam"
       }
+    },
+    {
+      "id": "m155",
+      "cat": "sites",
+      "title": "計畫結報小幫手（Windows 程式）",
+      "source": "ka75ura（臉書 Claude Taiwan 社團貼文署名李珺）",
+      "type": "Windows 程式",
+      "url": "https://github.com/ka75ura/set-helper-download",
+      "desc": "行政｜給承辦校內外計畫的老師：把每個計畫的經費、活動、公文和期限放在一起，用便條牆和經費矩陣看進度，超支會標紅；可算鐘點費、勞健保，一鍵產生支出憑證、收支結算表、照片成果等 Word／Excel 表件，也能匯入學校自己的空白表件。放入核定公文可用自己的 Gemini 金鑰自動建計畫，不設定也能手填。作者說資料只存在自己電腦。只支援 Windows，目前是公開測試版；還沒有數位簽章，第一次開會跳出 Windows 警告。作者保留所有權利，可免費下載使用，請從這個官方頁下載，不要轉傳安裝檔。",
+      "added": "2026-12-29"
     },
     {
       "id": "m094",
