@@ -1,7 +1,7 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v4.1",
-  "updated": "2026-12-27",
+  "version": "v4.2",
+  "updated": "2026-12-28",
   "categories": [
     {
       "id": "own",
@@ -89,6 +89,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v4.2",
+      "date": "2026-12-28",
+      "note": "新增零鴨蛋 ZeroEgg 整站",
+      "added": [
+        "m153"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v4.1",
       "date": "2026-12-27",
@@ -1621,6 +1632,20 @@
       "url": "https://sesns365.github.io/folder-spine-generator/",
       "desc": "行政文書｜線上排好資料夾側邊書背再列印或存 PDF：可選 4 孔（31.1 公分）或 3 孔（30.5 公分）、A4／B4／A3、直式或橫式字、色塊，也能放校徽圖片，一次做多條逐一修改。免登入，頁面寫明內容暫存在自己的瀏覽器。",
       "added": "2026-12-27"
+    },
+    {
+      "id": "m153",
+      "cat": "sites",
+      "title": "零鴨蛋 ZeroEgg 國小學習單",
+      "source": "ZeroEgg Team（零鴨蛋）",
+      "type": "學習單網站",
+      "url": "https://zeroegg.tw/",
+      "desc": "學習單產生｜學齡前到國小六年級，選好學習單、輸入或勾選課本內容，就排成 A4 列印或存 PDF：生字簿、筆順字帖、國字填空、注音、直式計算、九九乘法、數學與國語考卷、英文字帖與單字卡、運筆迷宮，另有筆順動畫、兒童新聞、Podcast 和「老師上課用」頁。免費、免註冊、無廣告（隱私政策寫明，只用 Google Analytics 算瀏覽量）。",
+      "added": "2026-12-28",
+      "extra": {
+        "label": "國語考卷產生器",
+        "url": "https://zeroegg.tw/tools/exam"
+      }
     },
     {
       "id": "m094",
