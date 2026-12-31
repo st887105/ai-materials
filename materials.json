@@ -1,7 +1,7 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v4.5",
-  "updated": "2026-12-30",
+  "version": "v4.6",
+  "updated": "2026-12-31",
   "categories": [
     {
       "id": "own",
@@ -89,6 +89,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v4.6",
+      "date": "2026-12-31",
+      "note": "新增成語動畫",
+      "added": [
+        "m159"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v4.5",
       "date": "2026-12-30",
@@ -1733,6 +1744,16 @@
         "label": "整套下載（Google 雲端硬碟）",
         "url": "https://drive.google.com/drive/folders/1iMcNzgBwz_hxSDj0mbFKkwgYcP67aQSM"
       }
+    },
+    {
+      "id": "m159",
+      "cat": "sites",
+      "title": "成語動畫（康軒六上成語＋學習單）",
+      "source": "張芳婷老師（臉書「台灣 EduAI 教師方舟」社團分享）",
+      "type": "網頁（Claude 公開頁面）",
+      "url": "https://claude.ai/artifact/1W32aS7X6VQAeffUBqcv2N",
+      "desc": "國語成語｜每個成語一支約一分鐘的動畫小故事，有旁白、字幕、直式注音、意思、造句、近義詞和反義詞；依課次分組（作者說六上來自 115 學年度康軒版國語），也能用生字找成語。可勾選成語、混合五種題型，做成 A4 學習單下載列印。分享貼文說有 51 支影片。頁面註明影片內容由 AI 編寫，上課前請對照教育部《成語典》。頁面放在 Claude 平台上，沒寫授權範圍。",
+      "added": "2026-12-31"
     },
     {
       "id": "m094",
