@@ -1,7 +1,7 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v4.6",
-  "updated": "2026-12-31",
+  "version": "v4.7",
+  "updated": "2027-01-01",
   "categories": [
     {
       "id": "own",
@@ -64,6 +64,12 @@
       "desc": "桃園市大勇國小瓦特老師用 AI 做的校務與教學工具，多數有免登入示範；學校正式使用多半要用學校 Google 帳號申請"
     },
     {
+      "id": "dongfu",
+      "name": "陳東甫老師的 YouTube 影片",
+      "icon": "🎬",
+      "desc": "資源班陳東甫老師的 YouTube 頻道精選，分成 Muse AI 示範、課文動畫、自製軟體與作業單教學、特教教材四類；課文動畫和軟體教學連到整個播放清單"
+    },
+    {
       "id": "cce",
       "name": "氣候變遷教案庫（教育部計畫）",
       "icon": "🌍",
@@ -89,6 +95,44 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v4.7",
+      "date": "2027-01-01",
+      "note": "新增分類：陳東甫老師的 YouTube 影片",
+      "added": [
+        "m160",
+        "m161",
+        "m162",
+        "m163",
+        "m164",
+        "m165",
+        "m166",
+        "m167",
+        "m168",
+        "m169",
+        "m170",
+        "m171",
+        "m172",
+        "m173",
+        "m174",
+        "m175",
+        "m176",
+        "m177",
+        "m178",
+        "m179",
+        "m180",
+        "m181",
+        "m182",
+        "m183",
+        "m184",
+        "m185",
+        "m186",
+        "m187"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v4.6",
       "date": "2026-12-31",
@@ -1980,6 +2024,286 @@
       "url": "https://dayong3d.water64.tw/",
       "desc": "參考作品｜大勇國小的 3D 校園導覽，簡報裡用來示範怎麼用老師的口吻寫規格給 AI。訪客模式免登入，只能走指定路線；自由探索要申請。",
       "added": "2026-12-26"
+    },
+    {
+      "id": "m160",
+      "cat": "dongfu",
+      "title": "Muse 示範：三分鐘做出課文繪本動畫",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "影片 3 分鐘",
+      "url": "https://www.youtube.com/watch?v=GX1DBztJrlQ",
+      "desc": "Muse AI 示範｜把課文交給 Muse，做成有畫面的繪本動畫，示範整個製作流程。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m161",
+      "cat": "dongfu",
+      "title": "Muse 示範：一次生成整冊教材",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "影片 1 分鐘",
+      "url": "https://www.youtube.com/watch?v=ItKfy2omnOo",
+      "desc": "Muse AI 示範｜讓 Muse 依某個出版社版本一次產出整冊的教材，附加速的解說版。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m162",
+      "cat": "dongfu",
+      "title": "Muse 示範：操控出題系統做整冊學習單",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "影片 1 分鐘",
+      "url": "https://www.youtube.com/watch?v=_11yghGIOu0",
+      "desc": "Muse AI 示範｜讓 Muse 操作出題網站，一次做出一整冊的學習單。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m163",
+      "cat": "dongfu",
+      "title": "Muse 示範：兩分鐘做好成語簡報",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "影片 1 分鐘",
+      "url": "https://www.youtube.com/watch?v=my09gAlWhts",
+      "desc": "Muse AI 示範｜用 Muse 快速做出成語教學簡報，畫面有成語解釋、例句和插圖。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m164",
+      "cat": "dongfu",
+      "title": "Muse 示範：擷取電子書內容再加插圖",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "影片 1 分鐘",
+      "url": "https://www.youtube.com/watch?v=0JunKqf1-rw",
+      "desc": "Muse AI 示範｜擷取電子書畫面後自動補上插圖；作者在影片說明欄附了要先裝進 Muse 的技能連結。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m165",
+      "cat": "dongfu",
+      "title": "Muse 示範：數學考卷報讀",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "影片 1 分鐘",
+      "url": "https://www.youtube.com/watch?v=iB7NClTNy94",
+      "desc": "Muse AI 示範｜讓 Muse 把數學考卷念給學生聽，連算式也能正確念讀，適合報讀需求。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m166",
+      "cat": "dongfu",
+      "title": "Muse 示範：讓 Muse 操控電腦",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "影片 2 分鐘",
+      "url": "https://www.youtube.com/watch?v=BhmJ4noxGys",
+      "desc": "Muse AI 示範｜示範 Muse 直接操作電腦畫面完成工作。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m167",
+      "cat": "dongfu",
+      "title": "翰林三上課文動畫（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 12 支",
+      "url": "https://www.youtube.com/playlist?list=PLVEezrBi4XJc",
+      "desc": "課文動畫｜翰林版國語三上各課的課文動畫，可直接在課堂播放。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m168",
+      "cat": "dongfu",
+      "title": "翰林三下課文動畫（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 11 支",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZJdiiynOc6YcpK3TPkAt_AY",
+      "desc": "課文動畫｜翰林版國語三下各課的課文動畫。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m169",
+      "cat": "dongfu",
+      "title": "翰林四上課文動畫（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 13 支",
+      "url": "https://www.youtube.com/playlist?list=PLc4Ez_3OPdxY",
+      "desc": "課文動畫｜翰林版國語四上各課的課文動畫，部分影片用 Muse 製作。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m170",
+      "cat": "dongfu",
+      "title": "翰林五上課文動畫（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 14 支",
+      "url": "https://www.youtube.com/playlist?list=PLQMKv6IuLMgE",
+      "desc": "課文動畫｜翰林版國語五上各課的課文動畫。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m171",
+      "cat": "dongfu",
+      "title": "注音符號拼音動畫試作（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 3 支",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZLcLP6KzvCihQYi_L_YEeQV",
+      "desc": "課文動畫｜注音符號拼音的動畫試作，可用在注音補救。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m172",
+      "cat": "dongfu",
+      "title": "Word 語音念讀增益集安裝教學（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 9 支",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZKDp_MtF5NSh28TK58MI2VI",
+      "desc": "自製軟體教學｜作者自製的 Word 念讀增益集（wordSpeakAddin）安裝步驟。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m173",
+      "cat": "dongfu",
+      "title": "Word 語音念讀增益集：巨集面板（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 4 支",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZLSDqx9HomyHiXykZJzuf25",
+      "desc": "自製軟體教學｜念讀增益集巨集面板的功能與用法。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m174",
+      "cat": "dongfu",
+      "title": "Word 語音念讀增益集：語音面板（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 3 支",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZIq1KJFo_lwr91OFovJRvdb",
+      "desc": "自製軟體教學｜念讀增益集語音面板的設定與用法。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m175",
+      "cat": "dongfu",
+      "title": "Word 文件自動插圖（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 6 支",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZKNMxKmeBMBS2izgIeWZfZg",
+      "desc": "自製軟體教學｜在 Word 文件裡自動幫語詞配上插圖。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m176",
+      "cat": "dongfu",
+      "title": "國字筆畫多字拆解程式（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 4 支",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZKqDdQy2TNT7xgOOAYq5hi6",
+      "desc": "自製軟體教學｜把多個國字拆成筆畫步驟，方便做筆順教材。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m177",
+      "cat": "dongfu",
+      "title": "可自訂的生字語詞作業單產生器（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 6 支",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZLt2iwfAEyn1KbMWQo8YUQO",
+      "desc": "作業單教學｜依課次生字語詞產生作業單，格式可以自己調整。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m178",
+      "cat": "dongfu",
+      "title": "筆順合併自動搜圖作業單產生器（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZJwi2PE2LdCwt9-1nri0Xxo",
+      "desc": "作業單教學｜筆順加自動找圖的作業單產生器使用說明。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m179",
+      "cat": "dongfu",
+      "title": "形似字選擇題測驗製作（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZI4eEWiB7IVh1AfWanYgOKh",
+      "desc": "作業單教學｜製作形似字選擇題測驗的步驟。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m180",
+      "cat": "dongfu",
+      "title": "國語文線上測驗產生器（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZL3MuttkOFEK2I8TD4PnbVd",
+      "desc": "作業單教學｜國語文線上測驗產生器的使用說明。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m181",
+      "cat": "dongfu",
+      "title": "剪映教材與 mp4 逐句念讀軟體教學（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 31 支",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZIna-IzRITJJU7AYblRt1u7",
+      "desc": "自製軟體教學｜用剪映做教材影片，以及逐句念讀軟體的操作，系列最完整。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m182",
+      "cat": "dongfu",
+      "title": "教材字型安裝說明（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 2 支",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZIuxNE53i32lEi0GzmTAeSc",
+      "desc": "自製軟體教學｜使用他的教材前要先安裝的字型。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m183",
+      "cat": "dongfu",
+      "title": "pointofix 搭配電子書（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 4 支",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZKVW479SPL_amUpk7EL0i4v",
+      "desc": "電子書輔助｜用免費畫筆軟體 pointofix 在電子書上標註講解。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m184",
+      "cat": "dongfu",
+      "title": "deskpin 搭配電子書（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 2 支",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZIGmTFafPbysEvc3RcqpF78",
+      "desc": "電子書輔助｜用 deskpin 把視窗釘在最上層，邊看電子書邊操作。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m185",
+      "cat": "dongfu",
+      "title": "用瀏覽器外掛教生字詞彙（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZIWvTPrAoZXKRQ1l2sno4_I",
+      "desc": "電子書輔助｜利用瀏覽器輔助外掛進行生字和詞彙教學。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m186",
+      "cat": "dongfu",
+      "title": "10 以內加法多媒體教材（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 3 支",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZIf4h5sZI7uUSQOWr5VzkFm",
+      "desc": "特教教材｜10 以內加法的多媒體教材，適合數學補救。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m187",
+      "cat": "dongfu",
+      "title": "手語（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 42 支",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZL0J-iWm413or7wc6cxDo0c",
+      "desc": "特教教材｜手語對話教學影片系列。",
+      "added": "2027-01-01"
     },
     {
       "id": "m101",
