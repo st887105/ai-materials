@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v4.9",
+  "version": "v5.0",
   "updated": "2027-01-01",
   "categories": [
     {
@@ -101,6 +101,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v5.0",
+      "date": "2027-01-01",
+      "note": "新增刷題王國中段考考點地圖",
+      "added": [
+        "m214"
+      ],
+      "changed": [],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v4.9",
       "date": "2027-01-01",
@@ -2029,6 +2040,20 @@
       "url": "https://gemini.google.com/customize/skills/d/1qCf6Z_ZhAFQ2LX90e3ZfWP53PnF9Inlb",
       "desc": "幫老師做出「自己專用的出題技能」：分三步驟問清楚考試對象、題型、題數和配圖需求，可上傳考古題或考卷格式當範本，最後封裝成專屬命題技能並試出一題驗收。支援 108 課綱素養題與華語文 TOCFL。要登入 Google，按「加入技能」才能用；作者建議用 Pro／Thinking 模型。",
       "added": "2026-12-24"
+    },
+    {
+      "id": "m214",
+      "cat": "exam",
+      "title": "刷題王：國中段考考點地圖（範例：數學七上翰林）",
+      "source": "刷題王（特殊情緒商號）",
+      "type": "網站（國中・高中，部分付費）",
+      "url": "https://www.shuati.tw/map?subject=%E6%95%B8%E5%AD%B8&view=topics&book=7%E4%B8%8A&publisher=%E7%BF%B0%E6%9E%97&segment=2&entry=kaodian_hub",
+      "desc": "國中｜選課本版本、冊次和第幾次段考，每個主題先看約 5 分鐘的考點短片，再刷歷屆段考題，錯題有 AI 逐選項解析。國中、高中共九科，另有會考、學測到國考的歷屆題。影片免費試看，免費版每支 60 秒；練題要用 Google 帳號登入，免費版每天 5 題，無限刷題的 VIP 每月 NT$299 起。老師開班看進度免費，學生席位另外收費。",
+      "extra": {
+        "label": "各科考點與影片",
+        "url": "https://www.shuati.tw/kaodian"
+      },
+      "added": "2027-01-01"
     },
     {
       "id": "m095",
