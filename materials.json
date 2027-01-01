@@ -1,6 +1,6 @@
 {
   "site": "車城國小｜AI教材專區",
-  "version": "v4.7",
+  "version": "v4.8",
   "updated": "2027-01-01",
   "categories": [
     {
@@ -70,6 +70,12 @@
       "desc": "資源班陳東甫老師的 YouTube 頻道精選，分成 Muse AI 示範、課文動畫、自製軟體與作業單教學、特教教材四類；課文動畫和軟體教學連到整個播放清單"
     },
     {
+      "id": "coder",
+      "name": "中年碼農的 AI 省時小工具",
+      "icon": "🧑‍💻",
+      "desc": "中年碼農部落格的圖文教學精選，不寫程式也能做網站、繪本和 LINE Bot；點進原文看完整步驟"
+    },
+    {
       "id": "cce",
       "name": "氣候變遷教案庫（教育部計畫）",
       "icon": "🌍",
@@ -95,6 +101,48 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v4.8",
+      "date": "2027-01-01",
+      "note": "同步更新各老師作品；陳東甫清單補齊；新增中年碼農分類",
+      "added": [
+        "m188",
+        "m189",
+        "m190",
+        "m191",
+        "m192",
+        "m193",
+        "m194",
+        "m195",
+        "m196",
+        "m197",
+        "m198",
+        "m199",
+        "m200",
+        "m201",
+        "m202",
+        "m203",
+        "m204",
+        "m205",
+        "m206",
+        "m207",
+        "m208",
+        "m209",
+        "m210",
+        "m211",
+        "m212"
+      ],
+      "changed": [
+        "m042",
+        "m100",
+        "m137",
+        "m150",
+        "m151",
+        "m187"
+      ],
+      "hidden": [],
+      "removed": []
+    },
     {
       "version": "v4.7",
       "date": "2027-01-01",
@@ -995,6 +1043,66 @@
       "added": "2026-12-18"
     },
     {
+      "id": "m188",
+      "cat": "kent",
+      "title": "剛好延伸屏",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "Windows 程式",
+      "url": "https://kentxchang.blogspot.com/2026/12/ipad-qr-app.html",
+      "desc": "課堂互動｜iPad 掃 QR Code 就變成 Windows 電腦的延伸或鏡像螢幕，最多 8 台，iPad 不用裝 App。電腦要管理員權限並裝虛擬顯示驅動，程式沒有簽章，Windows 可能跳出警告。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m189",
+      "cat": "kent",
+      "title": "剛好遙畫",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "Windows 程式",
+      "url": "https://kentxchang.blogspot.com/2026/12/blog-post_27.html",
+      "desc": "課堂互動｜拿平板或手機的瀏覽器遙控教室大屏電腦，還能即時畫記重點。大屏電腦跑免安裝程式，全部走校內網路，不用雲端帳號；教育和個人非商業使用免費。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m190",
+      "cat": "kent",
+      "title": "剛好怪獸島",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "網站需自建",
+      "url": "https://kentxchang.blogspot.com/2026/12/blog-post_31.html",
+      "desc": "課堂互動｜全班刷題喚醒怪獸、收集道具、布置自己的小島，老師後台管題庫和學習報告。學生用瀏覽器玩；老師要在電腦裝 Node.js，部署到自己的免費 Cloudflare 帳號，免費方案每天有用量上限。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m191",
+      "cat": "kent",
+      "title": "剛好桌面貼",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "Windows／Mac 程式",
+      "url": "https://kentxchang.blogspot.com/2026/12/google.html",
+      "desc": "行政｜把 Google 行事曆變成桌面便利貼，還能記待辦。連行事曆要 Google 帳號，學校帳號可能被限制；便利貼本身不用帳號。免費。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m192",
+      "cat": "kent",
+      "title": "剛好桌面整合工具",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "Windows 程式",
+      "url": "https://kentxchang.blogspot.com/2026/12/blog-post_569.html",
+      "desc": "行政｜桌面檔案依顏色分區整理（不搬動檔案）、常用程式工具列、行事曆便利貼整合在一起，可一鍵隱藏。Windows 免安裝、免費。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m193",
+      "cat": "kent",
+      "title": "學生評語生成與管理系統",
+      "source": "阿剛老師（雲林縣成功國小）",
+      "type": "網頁工具",
+      "url": "https://kentxchang.blogspot.com/2026/01/blog-post.html",
+      "desc": "班級經營｜用 Gemini 幫全班產生個別評語並填回表格，內建 48 項特質庫和提示詞範本，可匯入匯出。在 Gemini Canvas 可直接試用；下載到電腦用要填自己的 Gemini API Key。",
+      "added": "2027-01-01"
+    },
+    {
       "id": "m009",
       "cat": "hub",
       "title": "Puti-AI 教學工具庫（Teaching Tools Hub）",
@@ -1128,8 +1236,12 @@
       "source": "松禧老師（松禧老師教學日誌）",
       "type": "網頁工具",
       "url": "https://sunghsi-teach.blogspot.com/2026/12/blog-post.html",
-      "desc": "課堂活動｜語文競賽專用計時器：預設 3 分鐘、2:30 短鈴提醒、時間到長鳴，可一鍵換下一位選手，可改 3／4／5 分鐘賽制與鈴聲，手機掃碼就能遠端搖控。工具嵌在部落格文章裡，文章頁面有 Google 廣告會插進計時器畫面，按「網頁全版」也擋不掉。",
-      "added": "2026-12-18"
+      "desc": "課堂活動｜語文競賽專用計時器：預設 3 分鐘、2:30 短鈴提醒、時間到長鳴，可一鍵換下一位選手，可改 3／4／5 分鐘賽制與鈴聲，手機掃碼就能遠端搖控。工具嵌在部落格文章裡，文章頁面有 Google 廣告會插進計時器畫面，按「網頁全版」也擋不掉。12/22 新版可以先打上比賽標題；那篇文章只有截圖，沒有放工具連結。",
+      "added": "2026-12-18",
+      "extra": {
+        "label": "加標題新版說明",
+        "url": "https://sunghsi-teach.blogspot.com/2026/12/blog-post_22.html"
+      }
     },
     {
       "id": "m044",
@@ -1322,6 +1434,26 @@
         "label": "GCE 練功房",
         "url": "https://sunghsi-teach.blogspot.com/p/gce.html"
       }
+    },
+    {
+      "id": "m194",
+      "cat": "sunghsi",
+      "title": "自製線上著色板",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "Apps Script",
+      "url": "https://sunghsi-teach.blogspot.com/2026/12/apps-script_0355204018.html",
+      "desc": "課堂活動｜瀏覽器著色板，有油漆桶和筆刷，能把彩色圖片或 PDF 轉成線稿；低年級在平板上著色後可交到老師的雲端硬碟，設定集中在 Google 試算表。文章沒有寫安裝步驟。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m195",
+      "cat": "sunghsi",
+      "title": "康軒出題高手：用電子書出線上試卷",
+      "source": "松禧老師（松禧老師教學日誌）",
+      "type": "教學文章",
+      "url": "https://sunghsi-teach.blogspot.com/2026/09/blog-post.html",
+      "desc": "出題評量｜網管筆記，一步步示範用康軒電子書快速出線上試卷，從選科目、題數、班級、時間到看成績分析。",
+      "added": "2027-01-01"
     },
     {
       "id": "m062",
@@ -1620,6 +1752,20 @@
       }
     },
     {
+      "id": "m205",
+      "cat": "akai",
+      "title": "臺灣台語字音字形訓練平台（國小・國中語文競賽）",
+      "source": "阿凱老師（桃園市石門國小）",
+      "type": "網頁工具",
+      "url": "https://cagoooo.github.io/TaigiPhonics/",
+      "desc": "語文競賽｜準備全國語文競賽臺灣台語字音字形，800 題自編練習，有臺羅拼組鍵盤和 15 分鐘紙本模擬卷。",
+      "added": "2027-01-01",
+      "extra": {
+        "label": "阿凱老師介紹頁",
+        "url": "https://cagoooo.github.io/Akai/tool/162/"
+      }
+    },
+    {
       "id": "m087",
       "cat": "lichiaen",
       "title": "排課與調代課系統（公共程式平臺）",
@@ -1698,6 +1844,46 @@
       "added": "2026-12-20"
     },
     {
+      "id": "m196",
+      "cat": "lichiaen",
+      "title": "跨科成績個別寄信系統",
+      "source": "李佳恩老師（國立臺南大學附屬高級中學）",
+      "type": "GAS 需自行部署",
+      "url": "https://github.com/begin0808/score",
+      "desc": "行政｜把讀卡或全科成績單拆開，個別寄給多位家長信箱；檔案在瀏覽器本機解析、不存雲端，有 4 套配色主題。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m197",
+      "cat": "lichiaen",
+      "title": "高中生 AI Vibe Coding 實戰手冊伴讀網站",
+      "source": "李佳恩老師（國立臺南大學附屬高級中學）",
+      "type": "開源專案",
+      "url": "https://github.com/begin0808/vibecoding",
+      "desc": "程式教學｜搭配書的伴讀網站，有提示詞一鍵複製、範例網頁和學習歷程工具，對象是高中生。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m198",
+      "cat": "lichiaen",
+      "title": "LiveCaption 即時雙語字幕",
+      "source": "李佳恩老師（國立臺南大學附屬高級中學）",
+      "type": "Chrome 擴充功能",
+      "url": "https://github.com/begin0808/LiveCaption",
+      "desc": "影音字幕｜幫瀏覽器裡的影片即時加雙語字幕，語音辨識和翻譯都在自己電腦離線跑（SenseVoice、Ollama），要自己架設本機服務。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m199",
+      "cat": "lichiaen",
+      "title": "SmartRecorder 智慧錄音機",
+      "source": "李佳恩老師（國立臺南大學附屬高級中學）",
+      "type": "Windows 程式",
+      "url": "https://github.com/begin0808/SmartRecorder",
+      "desc": "影音字幕｜錄系統聲音、單一 App 的聲音並混入麥克風，靜音時自動分段、即時存成 MP3。MIT 授權。",
+      "added": "2027-01-01"
+    },
+    {
       "id": "m085",
       "cat": "sites",
       "title": "破音字教學 100 集（2）",
@@ -1723,7 +1909,7 @@
     },
     {
       "id": "m137",
-      "cat": "sites",
+      "cat": "dongfu",
       "title": "三家國語互動學習（東甫老師改編）",
       "source": "Muse.ai 分享頁（頁面署名東甫老師改編）",
       "type": "互動網頁",
@@ -1849,7 +2035,7 @@
     },
     {
       "id": "m150",
-      "cat": "hub",
+      "cat": "coder",
       "title": "AI 省時小工具（2）註冊 GitHub 並開啟兩步驟驗證",
       "source": "中年碼農（中年碼農的職場奇妙冒險）",
       "type": "圖文教學",
@@ -1859,7 +2045,7 @@
     },
     {
       "id": "m151",
-      "cat": "hub",
+      "cat": "coder",
       "title": "AI 省時小工具（3）用 ChatGPT 串接 GitHub 做個人網站",
       "source": "中年碼農（中年碼農的職場奇妙冒險）",
       "type": "圖文教學",
@@ -1870,6 +2056,46 @@
         "label": "先看第 2 篇：註冊 GitHub",
         "url": "https://coder-adventure.pages.dev/posts/ai-tools/github-signup-2fa/"
       }
+    },
+    {
+      "id": "m206",
+      "cat": "coder",
+      "title": "AI 省時小工具（4）用 Gemini Storybook 做繪本電子書",
+      "source": "中年碼農（中年碼農的職場奇妙冒險）",
+      "type": "圖文教學",
+      "url": "https://coder-adventure.pages.dev/posts/ai-tools/gemini-storybook-picture-book/",
+      "desc": "繪本創作｜用 Gemini Storybook 從一段文字描述做出約 10 頁、有插圖和朗讀的繪本，可下載 PDF 或分享連結。要 Google 帳號，免費帳號就能做，建議用電腦。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m207",
+      "cat": "coder",
+      "title": "AI 省時小工具（6）不寫程式做自動回話的 LINE Bot",
+      "source": "中年碼農（中年碼農的職場奇妙冒險）",
+      "type": "圖文教學",
+      "url": "https://coder-adventure.pages.dev/posts/ai-tools/line-reply-bot/",
+      "desc": "班級溝通｜用 Make 串接 LINE 官方帳號，做出會自動回話的 LINE Bot，不寫程式、不架主機；LINE 和 Make 的免費方案就夠。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m208",
+      "cat": "coder",
+      "title": "AI 省時小工具（7）讓三個 AI 透過 Notion 玩成語接龍",
+      "source": "中年碼農（中年碼農的職場奇妙冒險）",
+      "type": "圖文教學",
+      "url": "https://coder-adventure.pages.dev/posts/ai-tools/ai-relay-notion/",
+      "desc": "AI 體驗｜用手機讓 Claude、ChatGPT、Gemini 透過 Notion 和 Gmail 輪流玩成語接龍，示範多個 AI 接力；全部用免費帳號。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m209",
+      "cat": "coder",
+      "title": "AI 省時小工具（8）LINE Bot 依關鍵字回不同的話",
+      "source": "中年碼農（中年碼農的職場奇妙冒險）",
+      "type": "圖文教學",
+      "url": "https://coder-adventure.pages.dev/posts/ai-tools/line-bot-keyword-reply/",
+      "desc": "班級溝通｜接續第 6 篇，用 Make 的 Router 依訊息關鍵字回不同內容，其他訊息回一份選單。",
+      "added": "2027-01-01"
     },
     {
       "id": "m154",
@@ -1884,6 +2110,16 @@
         "label": "使用教學手冊（PDF）",
         "url": "https://fustyles.github.io/creativeProjects/piano-score-studio.pdf"
       }
+    },
+    {
+      "id": "m210",
+      "cat": "hub",
+      "title": "法蘭斯外語口說陪練",
+      "source": "法蘭斯（教學手冊署名，台灣高雄）",
+      "type": "網頁工具",
+      "url": "https://fustyles.github.io/creativeProjects/speaking-coach.html",
+      "desc": "外語口說｜設定情境和對話角色，用說的或打字跟 AI 角色練對話，每句附雙語翻譯、可朗讀，英語有 KK 或 IPA 音標。要填自己的 Gemini API 金鑰，免登入。",
+      "added": "2027-01-01"
     },
     {
       "id": "m097",
@@ -1918,12 +2154,62 @@
     {
       "id": "m100",
       "cat": "huaba",
-      "title": "華爸的物理園地（46 個互動模擬）",
+      "title": "華爸的物理園地（互動模擬）",
       "source": "華爸的數位魔法（華爸，物理老師）",
       "type": "網頁模擬",
-      "url": "https://physics-portal-iota.vercel.app/",
-      "desc": "自然科｜46 個互動物理化學模擬，分力學、波動、光學、熱學、電磁、化學、近代物理和理化遊戲，可依國中、高中篩選，不少可離線用；例如水波槽干涉、透鏡成像、光與顏色、樂音三要素、熱的傳播。每個都附原始碼。",
+      "url": "https://lab.huabamagic.com/",
+      "desc": "自然科｜力學、波動、光學、熱學、電磁、化學、近代物理的互動模擬和理化遊戲，開瀏覽器就能課堂示範或讓學生自己探索。原本的網址已轉到這個新網域。",
       "added": "2026-12-22"
+    },
+    {
+      "id": "m200",
+      "cat": "huaba",
+      "title": "AI 批改助手",
+      "source": "華爸的數位魔法（華爸，物理老師）",
+      "type": "網頁工具",
+      "url": "https://grading.huabamagic.com/",
+      "desc": "出題評量｜AI 依評分規準批改申論題，可拍照辨識手寫作答、加語音註解和示範改寫，結果能存回 Google 試算表。免費免登入，要填自己的 Gemini API Key；沒有金鑰也能先看示範結果。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m201",
+      "cat": "huaba",
+      "title": "MakerFlow 自評互評",
+      "source": "華爸的數位魔法（華爸，物理老師）",
+      "type": "網頁工具",
+      "url": "https://makerflow.huabamagic.com/",
+      "desc": "課堂活動｜專題、社團課的分組評分：QR Code 互評、貢獻度加權、老師評分規準和雷達圖。可接自己的 GAS 成績系統，也能只存在瀏覽器。免費。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m202",
+      "cat": "huaba",
+      "title": "會議簽到系統",
+      "source": "華爸的數位魔法（華爸，物理老師）",
+      "type": "LINE 工具",
+      "url": "https://huahua718-creator.github.io/liff-checkin/",
+      "desc": "行政｜用 QR Code 或代碼加 GPS 簽到，可匯出出席報表，在 LINE 裡開啟。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m203",
+      "cat": "huaba",
+      "title": "成績管理系統（Google 試算表範本）",
+      "source": "華爸的數位魔法（華爸，物理老師）",
+      "type": "試算表範本",
+      "url": "https://docs.google.com/spreadsheets/d/16_KGgfodr-71fZh-7vTFMxSBjzzgZv7sn8-QJ2l1lwE/edit",
+      "desc": "成績｜輸入成績後自動做班級分析和趨勢追蹤的 Google 試算表範本。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m204",
+      "cat": "huaba",
+      "title": "校園快速報名表單（試算表範本）",
+      "source": "華爸的數位魔法（華爸，物理老師）",
+      "type": "試算表範本",
+      "url": "https://docs.google.com/spreadsheets/d/1vlzrULmbT8QX8wLcdEp2D6s8C3zoTdTqT4jir5-LVAo/copy",
+      "desc": "行政｜活動報名表，自動統計各班人數、列印收據；開連結會在自己的雲端硬碟建立副本。",
+      "added": "2027-01-01"
     },
     {
       "id": "m141",
@@ -2300,9 +2586,29 @@
       "cat": "dongfu",
       "title": "手語（播放清單）",
       "source": "陳東甫（YouTube 頻道 @aday0123）",
-      "type": "播放清單 42 支",
+      "type": "播放清單 42 支（收錄）",
       "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZL0J-iWm413or7wc6cxDo0c",
-      "desc": "特教教材｜手語對話教學影片系列。",
+      "desc": "特教教材｜陳老師收錄的台灣手語課程，初級到中級，由國立嘉義大學特殊教育教學研究中心張榮興老師主講。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m211",
+      "cat": "dongfu",
+      "title": "同音異字與形近字測驗製作（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 8 支",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZJyHc9sMBT3JgHci53PvF4c",
+      "desc": "作業單教學｜用 Word 巨集做同音異字、形近字測驗，含巨集安全性設定和破音字修正。",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "m212",
+      "cat": "dongfu",
+      "title": "iPad 注音符號學習輔具使用說明（播放清單）",
+      "source": "陳東甫（YouTube 頻道 @aday0123）",
+      "type": "播放清單 14 支",
+      "url": "https://www.youtube.com/playlist?list=PL1vRjrnKxeZKsO_eT_qD46PiM_2FBF-cD",
+      "desc": "特教教材｜他早年自製的 iPad 注音學習輔具操作示範：課文念讀、字音配對、聲調、拼音和打字練習。影片約 14 年前上傳，這套輔具現在還能不能用沒有查證。",
       "added": "2027-01-01"
     },
     {
